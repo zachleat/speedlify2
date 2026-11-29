@@ -1,0 +1,457 @@
+{
+  "url": "https://fly.io/",
+  "name": "Fly.io",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1795981293140,
+  "date": "2026-11-29T19:41:33.140Z",
+  "runId": "2026-11-29T19-23-04-282Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 79629,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 76,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://fly.io/",
+    "finalUrl": "https://fly.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 70,
+      "accessibility": 96,
+      "best-practices": 77,
+      "seo": 85,
+      "agentic-browsing": 75
+    },
+    "timings": {
+      "fcp": 1658,
+      "lcp": 4883,
+      "si": 1949,
+      "tbt": 445,
+      "tti": 9607,
+      "cls": 0,
+      "ttfb": 604,
+      "maxPotentialFid": 203,
+      "serverResponseTime": 15,
+      "networkRtt": 77.8,
+      "networkServerLatency": 30.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 62.2,
+      "resourceLoadDelay": 29.1,
+      "resourceLoadDuration": 45.4,
+      "elementRenderDelay": 140.2
+    },
+    "weight": {
+      "total": 1514928,
+      "requests": 56,
+      "mainDocument": 21061,
+      "byType": {
+        "total": {
+          "bytes": 1514928,
+          "requests": 50
+        },
+        "script": {
+          "bytes": 807987,
+          "requests": 9
+        },
+        "image": {
+          "bytes": 314134,
+          "requests": 25
+        },
+        "font": {
+          "bytes": 224665,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 123079,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 25408,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 19655,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 294508,
+          "requests": 7
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 1,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 276684,
+      "mainThreadMs": 53.9,
+      "top": [
+        {
+          "entity": "Stripe",
+          "bytes": 276297,
+          "mainThreadMs": 53.5,
+          "byType": {
+            "script": 276297
+          },
+          "typedBytes": 276297
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 387,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "script": 387
+          },
+          "typedBytes": 387
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1954,
+      "byGroup": {
+        "scriptEvaluation": 652.7,
+        "other": 538.3,
+        "styleLayout": 384.1,
+        "scriptParseCompile": 218.4,
+        "paintCompositeRender": 66.1,
+        "parseHTML": 65.8,
+        "garbageCollection": 28.5
+      },
+      "bootupMs": 853.9,
+      "longTasks": 8,
+      "longestTaskMs": 203
+    },
+    "dom": {
+      "elements": 635,
+      "depth": 13,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 499346,
+      "unusedCssBytes": 117030,
+      "legacyJsBytes": 17295,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 754,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 285474.8,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "svg-img-alt",
+          "title": "SVG elements with an `img` role do not have an accessible text alternative",
+          "weight": 1,
+          "nodes": 6
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 40,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 51
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2910.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T19:41:34.326Z",
+      "runtimeMs": 15099.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 766,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 2144.7,
+    "elementRenderDelay": 578.4
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-10-31",
+      "last": "2026-11-27"
+    },
+    "metrics": {
+      "ttfb": {
+        "p75": 780,
+        "rating": "good",
+        "distribution": {
+          "good": 75.5,
+          "needsImprovement": 19,
+          "poor": 5.5
+        }
+      },
+      "fcp": {
+        "p75": 2106,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 67.1,
+          "needsImprovement": 21.6,
+          "poor": 11.3
+        }
+      },
+      "inp": {
+        "p75": 132,
+        "rating": "good",
+        "distribution": {
+          "good": 86.7,
+          "needsImprovement": 11.7,
+          "poor": 1.7
+        }
+      },
+      "lcp": {
+        "p75": 2311,
+        "rating": "good",
+        "distribution": {
+          "good": 78.2,
+          "needsImprovement": 14.5,
+          "poor": 7.3
+        }
+      },
+      "rtt": {
+        "p75": 198,
+        "rating": null,
+        "distribution": {
+          "good": 29.2,
+          "needsImprovement": 57,
+          "poor": 13.8
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 96.8,
+          "needsImprovement": 2.4,
+          "poor": 0.9
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "fly",
+      "name": "Fly.io",
+      "icon": "Flydotio",
+      "source": "fly-request-id"
+    },
+    "headers": {
+      "fly-request-id": "01M8MD9S50N6E3BJPP4ZMFVP5K-iad",
+      "server": "Fly/9bb2ac9a88 (2026-11-23)",
+      "via": "1.1 fly.io"
+    },
+    "violations": 19,
+    "passes": 870,
+    "incomplete": 35,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 11,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".justify-around.min-w-full.animate-infinite-scroll:nth-child(1) > .md\\:justify-start.gap-8.justify-center:nth-child(1) > .p-4.lg\\:px-6[href$=\"builder.io\"] > img[alt=\"Builder.io\"][height=\"24\"]",
+            "snippet": "<img src=\"/phx/images/builderio-49040d5f48090f4b80961a5c0e975e9f.svg?vsn=d\" alt=\"Builder.io\" height=\"24\">"
+          },
+          {
+            "selector": ".justify-around.min-w-full.animate-infinite-scroll:nth-child(1) > .md\\:justify-start.gap-8.justify-center:nth-child(2) > .p-4.lg\\:px-6[href$=\"www.mercor.com\"] > .h-7[alt=\"Mercor\"][height=\"28\"]",
+            "snippet": "<img src=\"/phx/images/mercor-a7ffc13de45fe6eff409813c0014675e.png?vsn=d\" alt=\"Mercor\" height=\"28\" class=\"h-7\">"
+          },
+          {
+            "selector": ".justify-around.min-w-full.animate-infinite-scroll:nth-child(1) > .md\\:justify-start.gap-8.justify-center:nth-child(3) > .p-4.lg\\:px-6[href$=\"cogram.com\"] > .h-6[alt=\"Cogram\"][height=\"24\"]",
+            "snippet": "<img src=\"/phx/images/cogram-f563a22679f9ec18b64850196ea0de94.svg?vsn=d\" alt=\"Cogram\" height=\"24\" class=\"h-6\">"
+          },
+          {
+            "selector": ".justify-around.min-w-full.animate-infinite-scroll:nth-child(1) > .md\\:justify-start.gap-8.justify-center:nth-child(4) > .p-4.lg\\:px-6[href$=\"getmocha.com\"] > .h-6[alt=\"Mocha\"][height=\"24\"]",
+            "snippet": "<img src=\"/phx/images/mocha-f959a31e6ecf819b3e46138a3ea92391.svg?vsn=d\" alt=\"Mocha\" height=\"24\" class=\"h-6\">"
+          },
+          {
+            "selector": ".justify-around.min-w-full.animate-infinite-scroll:nth-child(1) > .md\\:justify-start.gap-8.justify-center:nth-child(5) > .p-4.lg\\:px-6[href$=\"context.ai\"] > .h-6[alt=\"Context\"][height=\"24\"]",
+            "snippet": "<img src=\"/phx/images/context-8058d9902ba3a54da31b6d346b48c4b1.svg?vsn=d\" alt=\"Context\" height=\"24\" class=\"h-6\">"
+          }
+        ]
+      },
+      {
+        "id": "svg-img-alt",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "<svg> elements with an img or image role must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#hero-deploy > .opacity-50.group-hover\\/btn\\:opacity-100.transition-opacity > .w-0.group-hover\\/btn\\:w-2\\.5.translate-x-2\\.5",
+            "snippet": "<svg role=\"img\" viewBox=\"0 0 16 16\" width=\"0\" height=\"10\" fill=\"currentColor\" class=\"w-0 group-hover/btn:w-2.5 h-3 translate-x-2.5 ease-out duration-200 transition-all transform-gpu\"> <path d=\"M1 9h1…"
+          },
+          {
+            "selector": "#hero-deploy > .opacity-50.group-hover\\/btn\\:opacity-100.transition-opacity > .size-\\[0\\.7em\\][width=\"10\"][role=\"img\"]",
+            "snippet": "<svg role=\"img\" viewBox=\"0 0 16 16\" width=\"10\" height=\"10\" fill=\"currentColor\" class=\"size-[0.7em]\"> <path d=\"M7.293 1.707L13.586 8l-6.293 6.293a1 1 0 001.414 1.414l7-7a.999.999 0 000-1.414l-7-7a1 1 …"
+          },
+          {
+            "selector": ".btn-translucent > .opacity-50.group-hover\\/btn\\:opacity-100.transition-opacity > .w-0.group-hover\\/btn\\:w-2\\.5.translate-x-2\\.5",
+            "snippet": "<svg role=\"img\" viewBox=\"0 0 16 16\" width=\"0\" height=\"10\" fill=\"currentColor\" class=\"w-0 group-hover/btn:w-2.5 h-3 translate-x-2.5 ease-out duration-200 transition-all transform-gpu\"> <path d=\"M1 9h1…"
+          },
+          {
+            "selector": ".btn-translucent > .opacity-50.group-hover\\/btn\\:opacity-100.transition-opacity > .size-\\[0\\.7em\\][width=\"10\"][role=\"img\"]",
+            "snippet": "<svg role=\"img\" viewBox=\"0 0 16 16\" width=\"10\" height=\"10\" fill=\"currentColor\" class=\"size-[0.7em]\"> <path d=\"M7.293 1.707L13.586 8l-6.293 6.293a1 1 0 001.414 1.414l7-7a.999.999 0 000-1.414l-7-7a1 1 …"
+          },
+          {
+            "selector": "#home-closing-cta-primary > .opacity-50.group-hover\\/btn\\:opacity-100.transition-opacity > .w-0.group-hover\\/btn\\:w-2\\.5.translate-x-2\\.5",
+            "snippet": "<svg role=\"img\" viewBox=\"0 0 16 16\" width=\"0\" height=\"10\" fill=\"currentColor\" class=\"w-0 group-hover/btn:w-2.5 h-3 translate-x-2.5 ease-out duration-200 transition-all transform-gpu\"> <path d=\"M1 9h1…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#hero-deploy",
+            "snippet": "<a href=\"/app/sign-up\" id=\"hero-deploy\" class=\"gap-2 btn-xl btn-orange group/btn rounded-full\">"
+          },
+          {
+            "selector": "#home-closing-cta-primary",
+            "snippet": "<a href=\"/app/sign-up\" id=\"home-closing-cta-primary\" class=\"gap-2 btn-xl btn-orange group/btn rounded-full\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "57e782bc5d3a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "70d97f919884",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "df84baa0f275",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "eea892ae1c8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "7f6bfa066c7c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
