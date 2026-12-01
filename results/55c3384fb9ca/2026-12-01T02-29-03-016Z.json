@@ -1,0 +1,278 @@
+{
+  "url": "https://esthesis.org/",
+  "name": "esthesis.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796092143016,
+  "date": "2026-12-01T02:29:03.016Z",
+  "runId": "2026-12-01T02-26-54-974Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 37090,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 57,
+    "max": 72,
+    "spread": 15,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://esthesis.org/",
+    "finalUrl": "https://esthesis.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 57,
+      "accessibility": 83,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2459,
+      "lcp": 10707,
+      "si": 6033,
+      "tbt": 392,
+      "tti": 11542,
+      "cls": 0,
+      "ttfb": 741,
+      "maxPotentialFid": 833,
+      "serverResponseTime": 235,
+      "networkRtt": 41.6,
+      "networkServerLatency": 290.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 285.8,
+      "resourceLoadDelay": 293,
+      "resourceLoadDuration": 377.5,
+      "elementRenderDelay": 204.3
+    },
+    "weight": {
+      "total": 3076385,
+      "requests": 24,
+      "mainDocument": 72782,
+      "byType": {
+        "total": {
+          "bytes": 3076385,
+          "requests": 23
+        },
+        "image": {
+          "bytes": 2683962,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 225673,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 72782,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 65132,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 24629,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 4207,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 243540,
+          "requests": 4
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 243540,
+      "mainThreadMs": 8.6,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 233062,
+          "mainThreadMs": 2.5,
+          "byType": {
+            "stylesheet": 17332,
+            "font": 215730
+          },
+          "typedBytes": 233062
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 6.1,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2245.9,
+      "byGroup": {
+        "scriptEvaluation": 1750.8,
+        "other": 304.4,
+        "styleLayout": 89.6,
+        "parseHTML": 60.4,
+        "paintCompositeRender": 16.7,
+        "scriptParseCompile": 16.6,
+        "garbageCollection": 7.4
+      },
+      "bootupMs": 1746.6,
+      "longTasks": 2,
+      "longestTaskMs": 833
+    },
+    "dom": {
+      "elements": 312,
+      "depth": 11,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 58693,
+      "legacyJsBytes": 10483,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 920,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 4191.2,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 40
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2963.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T02:29:04.238Z",
+      "runtimeMs": 9119.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a62eaa45cd1c2864-DFW",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "de1b3df8e67c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "6db6ac2fa15f",
+        "nonce": "fe45772fba2a",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
