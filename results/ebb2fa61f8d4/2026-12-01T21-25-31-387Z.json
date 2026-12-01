@@ -1,0 +1,547 @@
+{
+  "url": "https://buildkite.com/",
+  "name": "buildkite.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796160331387,
+  "date": "2026-12-01T21:25:31.387Z",
+  "runId": "2026-12-01T21-24-23-782Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 50717,
+  "error": null,
+  "variance": {
+    "min": 50,
+    "max": 95,
+    "spread": 45,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://buildkite.com/",
+    "finalUrl": "https://buildkite.com/home/",
+    "redirect": {
+      "from": "https://buildkite.com/",
+      "to": "https://buildkite.com/home",
+      "chain": [
+        {
+          "url": "https://buildkite.com/",
+          "status": 302
+        },
+        {
+          "url": "https://buildkite.com/home/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 84,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 73
+    },
+    "timings": {
+      "fcp": 1214,
+      "lcp": 1214,
+      "si": 2950,
+      "tbt": 264,
+      "tti": 8211,
+      "cls": 0,
+      "ttfb": 614,
+      "maxPotentialFid": 117,
+      "serverResponseTime": 11,
+      "networkRtt": 0.9,
+      "networkServerLatency": 60.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 24.9,
+      "elementRenderDelay": 161
+    },
+    "weight": {
+      "total": 2396697,
+      "requests": 129,
+      "mainDocument": 37865,
+      "byType": {
+        "total": {
+          "bytes": 2396697,
+          "requests": 129
+        },
+        "image": {
+          "bytes": 1478333,
+          "requests": 71
+        },
+        "script": {
+          "bytes": 687782,
+          "requests": 46
+        },
+        "font": {
+          "bytes": 128083,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 61611,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 37865,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3023,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 227546,
+          "requests": 33
+        }
+      },
+      "scripts": 46,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 227546,
+      "mainThreadMs": 45.5,
+      "top": [
+        {
+          "entity": "Hubspot",
+          "bytes": 109192,
+          "mainThreadMs": 45.3,
+          "byType": {
+            "script": 106702,
+            "other": 1677,
+            "image": 813
+          },
+          "typedBytes": 109192
+        },
+        {
+          "entity": "buildkiteassets.com",
+          "bytes": 79381,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 79381
+          },
+          "typedBytes": 79381
+        },
+        {
+          "entity": "typenetwork.com",
+          "bytes": 38386,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 1491,
+            "font": 36895
+          },
+          "typedBytes": 38386
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 587,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 587
+          },
+          "typedBytes": 587
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4277.5,
+      "byGroup": {
+        "other": 1644.5,
+        "scriptEvaluation": 1343.1,
+        "styleLayout": 651,
+        "paintCompositeRender": 417.9,
+        "parseHTML": 122.8,
+        "garbageCollection": 50.8,
+        "scriptParseCompile": 47.3
+      },
+      "bootupMs": 1344.7,
+      "longTasks": 14,
+      "longestTaskMs": 117
+    },
+    "dom": {
+      "elements": 1665,
+      "depth": 23,
+      "maxChildren": 65
+    },
+    "waste": {
+      "unusedJsBytes": 264266,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 302,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 302715,
+      "poorlyCachedCount": 29
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 31,
+      "failingNodes": 21,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 13
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 763.6,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2544.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:26:04.650Z",
+      "runtimeMs": 15737.1
+    }
+  },
+  "field": {
+    "source": "crux",
+    "scope": "landing",
+    "url": "https://buildkite.com/home/",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-02",
+      "last": "2026-11-29"
+    },
+    "metrics": {
+      "ttfb": {
+        "p75": 930,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 67,
+          "needsImprovement": 24.6,
+          "poor": 8.4
+        }
+      },
+      "fcp": {
+        "p75": 1691,
+        "rating": "good",
+        "distribution": {
+          "good": 77.8,
+          "needsImprovement": 15.5,
+          "poor": 6.7
+        }
+      },
+      "inp": {
+        "p75": 166,
+        "rating": "good",
+        "distribution": {
+          "good": 82.4,
+          "needsImprovement": 11,
+          "poor": 6.6
+        }
+      },
+      "lcp": {
+        "p75": 2343,
+        "rating": "good",
+        "distribution": {
+          "good": 77.2,
+          "needsImprovement": 10.4,
+          "poor": 12.3
+        }
+      },
+      "rtt": {
+        "p75": 160,
+        "rating": null,
+        "distribution": {
+          "good": 38.8,
+          "needsImprovement": 50,
+          "poor": 11.1
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 99.8,
+          "needsImprovement": 0.2,
+          "poor": 0
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.7",
+      "source": "meta",
+      "raw": "Astro v7.4.7"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.7"
+      ],
+      "marks": [
+        "astro",
+        "react",
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudfront",
+      "name": "CloudFront",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "CloudFront",
+      "via": "1.1 44147ec36a13b8400f9afbf3bfc1f8d8.cloudfront.net (CloudFront), 1.1 5d507257661db55dbda3e53dd8b38dce.cloudfront.net (C",
+      "x-amz-cf-id": "iDAslfxCqdEyhykJ5SbSrxV3qJRlakD_KWvrmzI_QrvgEpLcAU_CLw=="
+    },
+    "violations": 137,
+    "passes": 1808,
+    "incomplete": 55,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 118,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".z-2",
+            "snippet": "<div class=\"dark relative z-2 pt-20\">"
+          },
+          {
+            "selector": ".h-fit",
+            "snippet": "<div class=\"mx-auto w-fit z-50 h...\" style=\"opacity: 1; transfor...\">"
+          },
+          {
+            "selector": ".p-4.gap-4.justify-between",
+            "snippet": "<div class=\"flex items-center justify-between gap-4 p-4\">"
+          },
+          {
+            "selector": ".mt-0 > .justify-end.whitespace-nowrap.h-full",
+            "snippet": "<div class=\"flex h-full flex-col justify-end whitespace-nowrap\">"
+          },
+          {
+            "selector": ".items-end",
+            "snippet": "<div class=\"m-4 grid grid-cols-2 items-end rounded-md bg-[#5a547841] p-3\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 11,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".bento-drawer:nth-child(2) > .bg-brand-navy-200.gap-px.md\\:grid > .sm\\:col-\\[var\\(--colSpan\\)\\].sm\\:row-\\[var\\(--rowSpan\\)\\].bg-brand-navy-50 > .md\\:pb-6.md\\:pt-12.pb-3 > .sm\\:pr-6.md\\:pr-12 > .mb-2.text-brand-purple1-500.dark\\:text-brand-purple1-400",
+            "snippet": "<p class=\"font-mono text-brand-purple1-500 dark:text-brand-purple1-400 text-sm md:text-base mb-2\"> Workflow Automation </p>"
+          },
+          {
+            "selector": ".bento-drawer:nth-child(3) > .bg-brand-navy-200.gap-px.md\\:grid > .sm\\:col-\\[var\\(--colSpan\\)\\].sm\\:row-\\[var\\(--rowSpan\\)\\].bg-brand-navy-50 > .md\\:pb-6.md\\:pt-12.pb-3 > .sm\\:pr-6.md\\:pr-12 > .mb-2.text-brand-purple1-500.dark\\:text-brand-purple1-400",
+            "snippet": "<p class=\"font-mono text-brand-purple1-500 dark:text-brand-purple1-400 text-sm md:text-base mb-2\"> Test Optimization </p>"
+          },
+          {
+            "selector": ".bento-drawer:nth-child(4) > .bg-brand-navy-200.gap-px.md\\:grid > .sm\\:col-\\[var\\(--colSpan\\)\\].sm\\:row-\\[var\\(--rowSpan\\)\\].bg-brand-navy-50 > .md\\:pb-6.md\\:pt-12.pb-3 > .sm\\:pr-6.md\\:pr-12 > .mb-2.text-brand-purple1-500.dark\\:text-brand-purple1-400",
+            "snippet": "<p class=\"font-mono text-brand-purple1-500 dark:text-brand-purple1-400 text-sm md:text-base mb-2\"> Supply Chain Security </p>"
+          },
+          {
+            "selector": ".bento-drawer:nth-child(5) > .bg-brand-navy-200.gap-px.md\\:grid > .sm\\:col-\\[var\\(--colSpan\\)\\].sm\\:row-\\[var\\(--rowSpan\\)\\].bg-brand-navy-50 > .md\\:pb-6.md\\:pt-12.pb-3 > .sm\\:pr-6.md\\:pr-12 > .mb-2.text-brand-purple1-500.dark\\:text-brand-purple1-400",
+            "snippet": "<p class=\"font-mono text-brand-purple1-500 dark:text-brand-purple1-400 text-sm md:text-base mb-2\"> AI Workflows </p>"
+          },
+          {
+            "selector": "div:nth-child(3) > .mb-4",
+            "snippet": "<h3 class=\"mb-4 font-mono text-sm text-brand-purple1-500 dark:text-brand-purple1-400\"> Resources </h3>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".size-6.opacity-80[href$=\"buildkite\"]:nth-child(1)",
+            "snippet": "<a href=\"https://x.com/buildkite\" class=\"size-6 opacity-80 transition-opacity hover:opacity-100\">"
+          },
+          {
+            "selector": ".size-6.opacity-80[href$=\"buildkite\"]:nth-child(2)",
+            "snippet": "<a href=\"https://github.com/buildkite\" class=\"size-6 opacity-80 transition-opacity hover:opacity-100\">"
+          },
+          {
+            "selector": ".size-6.opacity-80[href$=\"buildkite\"]:nth-child(3)",
+            "snippet": "<a href=\"https://youtube.com/buildkite\" class=\"size-6 opacity-80 transition-opacity hover:opacity-100\">"
+          },
+          {
+            "selector": ".size-6.opacity-80.hover\\:opacity-100:nth-child(4)",
+            "snippet": "<a href=\"https://linkedin.com/company/buildkite\" class=\"size-6 opacity-80 transition-opacity hover:opacity-100\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".opacity-100",
+            "snippet": "<button class=\"transition-opacity text-white opacity-100\">"
+          },
+          {
+            "selector": "div[data-customer=\"Canva\"] > .opacity-70.text-brand-navy-200",
+            "snippet": "<button class=\"transition-opacity text-brand-navy-200 opacity-70\">"
+          },
+          {
+            "selector": "div[data-customer=\"Slack\"] > .opacity-70.text-brand-navy-200",
+            "snippet": "<button class=\"transition-opacity text-brand-navy-200 opacity-70\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".object-left-top",
+            "snippet": "<img src=\"/_astro/ui_uber.CIIzUl7L.svg\" class=\"pointer-events-none w-full object-cover object-left-top\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "4170a5eede28",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "144",
+          "etag": "W/\"1f2f46cc8ab6348924ab2e8f5e5c2905\"",
+          "last-modified": "Mon, 30 Nov 2026 22:32:01 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "4170a5eede28",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "161",
+          "etag": "W/\"1f2f46cc8ab6348924ab2e8f5e5c2905\"",
+          "last-modified": "Mon, 30 Nov 2026 22:32:01 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "4170a5eede28",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "176",
+          "etag": "W/\"1f2f46cc8ab6348924ab2e8f5e5c2905\"",
+          "last-modified": "Mon, 30 Nov 2026 22:32:01 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
