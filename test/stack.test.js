@@ -128,6 +128,13 @@ describe("generator detection", () => {
 		assert.ok(!probe.marks.includes("remix"), "and is not mistaken for Remix");
 	});
 
+	test("recognizes TanStack Start over the Vite fallback", () => {
+		// sarthakmishra.com: Vite-hashed assets plus the router's SSR state.
+		const probe = withDom("", pageProbe, { $_TSR: {} });
+		assert.ok(probe.marks.includes("tanstackstart"));
+		assert.equal(detectGenerator({ ...probe, marks: [...probe.marks, "vite"] }).id, "tanstackstart");
+	});
+
 	test("ignores React Router in library mode", () => {
 		// Library mode sets only the version global, on apps some other tool built.
 		const probe = withDom("", pageProbe, { __reactRouterVersion: "7.9.1" });
