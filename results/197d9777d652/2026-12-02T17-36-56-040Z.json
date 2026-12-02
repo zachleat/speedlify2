@@ -1,0 +1,558 @@
+{
+  "url": "https://roxi.tv/",
+  "name": "roxi.tv",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233016040,
+  "date": "2026-12-02T17:36:56.040Z",
+  "runId": "2026-12-02T17-32-24-766Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 30783,
+  "error": null,
+  "variance": {
+    "min": 50,
+    "max": 67,
+    "spread": 17,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://roxi.tv/",
+    "finalUrl": "https://roxi.tv/us/",
+    "redirect": {
+      "from": "https://roxi.tv/",
+      "to": "https://roxi.tv/us",
+      "chain": [
+        {
+          "url": "https://roxi.tv/",
+          "status": 302
+        },
+        {
+          "url": "https://roxi.tv/us",
+          "status": 302
+        },
+        {
+          "url": "https://roxi.tv/us/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302,
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 2
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 64,
+      "accessibility": 83,
+      "best-practices": 77,
+      "seo": 83,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1239,
+      "lcp": 5879,
+      "si": 1239,
+      "tbt": 578,
+      "tti": 10336,
+      "cls": 0,
+      "ttfb": 628,
+      "maxPotentialFid": 205,
+      "serverResponseTime": 19,
+      "networkRtt": 3,
+      "networkServerLatency": 86.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 70.9,
+      "resourceLoadDelay": 9.8,
+      "resourceLoadDuration": 48.1,
+      "elementRenderDelay": 67.8
+    },
+    "weight": {
+      "total": 5164507,
+      "requests": 83,
+      "mainDocument": 84753,
+      "byType": {
+        "total": {
+          "bytes": 5164507,
+          "requests": 69
+        },
+        "image": {
+          "bytes": 2087659,
+          "requests": 15
+        },
+        "media": {
+          "bytes": 1657886,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 1238355,
+          "requests": 34
+        },
+        "document": {
+          "bytes": 85757,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 77979,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 10187,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 6684,
+          "requests": 12
+        },
+        "third-party": {
+          "bytes": 861743,
+          "requests": 30
+        }
+      },
+      "scripts": 34,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 10,
+      "bytes": 847642,
+      "mainThreadMs": 273.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 538249,
+          "mainThreadMs": 163.4,
+          "byType": {
+            "script": 538249
+          },
+          "typedBytes": 538249
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 216597,
+          "mainThreadMs": 72.2,
+          "byType": {
+            "script": 216563,
+            "image": 34
+          },
+          "typedBytes": 216597
+        },
+        {
+          "entity": "ARM",
+          "bytes": 21494,
+          "mainThreadMs": 11,
+          "byType": {
+            "script": 21116,
+            "other": 378
+          },
+          "typedBytes": 21494
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 20958,
+          "mainThreadMs": 9.6,
+          "byType": {
+            "script": 20875,
+            "other": 83
+          },
+          "typedBytes": 20958
+        },
+        {
+          "entity": "Mouseflow",
+          "bytes": 20078,
+          "mainThreadMs": 2.8,
+          "byType": {
+            "script": 20078
+          },
+          "typedBytes": 20078
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1959.5,
+      "byGroup": {
+        "scriptEvaluation": 1165.7,
+        "other": 414.2,
+        "scriptParseCompile": 226.3,
+        "styleLayout": 61.3,
+        "paintCompositeRender": 34.6,
+        "garbageCollection": 30.9,
+        "parseHTML": 26.5
+      },
+      "bootupMs": 1229,
+      "longTasks": 8,
+      "longestTaskMs": 205
+    },
+    "dom": {
+      "elements": 307,
+      "depth": 14,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 419717,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10865,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 2813527.575,
+      "poorlyCachedCount": 46
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 23,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 6
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 778.1,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3022,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:37:07.326Z",
+      "runtimeMs": 7872
+    }
+  },
+  "field": {
+    "source": "crux",
+    "scope": "origin",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-03",
+      "last": "2026-11-30"
+    },
+    "metrics": {
+      "ttfb": {
+        "p75": 927,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 72.4,
+          "needsImprovement": 20.5,
+          "poor": 7.1
+        }
+      },
+      "fcp": {
+        "p75": 1436,
+        "rating": "good",
+        "distribution": {
+          "good": 83,
+          "needsImprovement": 11.7,
+          "poor": 5.3
+        }
+      },
+      "inp": {
+        "p75": 81,
+        "rating": "good",
+        "distribution": {
+          "good": 95.5,
+          "needsImprovement": 3.2,
+          "poor": 1.2
+        }
+      },
+      "lcp": {
+        "p75": 1479,
+        "rating": "good",
+        "distribution": {
+          "good": 90.2,
+          "needsImprovement": 7.5,
+          "poor": 2.3
+        }
+      },
+      "rtt": {
+        "p75": 119,
+        "rating": null,
+        "distribution": {
+          "good": 52.7,
+          "needsImprovement": 41.2,
+          "poor": 6.1
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 92.1,
+          "needsImprovement": 2,
+          "poor": 5.9
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 b77313059f3d50280ced20238b151620.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "x4YeTFbnC48ctrNsAiKsOM-nrMztrjrr6j0F4DStqK55NvU2HSqhGg=="
+    },
+    "violations": 22,
+    "passes": 394,
+    "incomplete": 26,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 13,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "astro-island[uid=\"17OX4d\"]",
+            "snippet": "<astro-island uid=\"17OX4d\" prefix=\"r21\" component-url=\"/_astro/HomeHeroUS.COVBa2Q0.js\" component-export=\"default\" renderer-url=\"/_astro/client.BSrl2iGe.js\" props=\"{}\" client=\"load\" opts=\"{\"name\":\"Hom…"
+          },
+          {
+            "selector": "astro-island[uid=\"Z108D6L\"]",
+            "snippet": "<astro-island uid=\"Z108D6L\" component-url=\"/_astro/ScrollIndicator.Bqs4Ck1H.js\" component-export=\"default\" renderer-url=\"/_astro/client.BSrl2iGe.js\" props=\"{\"scrollToId\":[0,\"content\"]}\" client=\"only\"…"
+          },
+          {
+            "selector": ".md\\:\\!mt-12",
+            "snippet": "<section class=\"w-[1280px] max-w-full lg:px-8 mx-auto overflow-hidden !mt-8 md:!mt-12\">"
+          },
+          {
+            "selector": ".\\!text-\\[22px\\]",
+            "snippet": "<p class=\"text-base-mobile md:text-base mb-2 !text-[22px] !leading-[38px] md:!text-3xl font-semibold\">Your own personal</p>"
+          },
+          {
+            "selector": ".py-8 > picture:nth-child(2)",
+            "snippet": "<picture>"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#header-link-roxi > picture > img",
+            "snippet": "<img src=\"data:image/png;base6...\" srcset=\"data:image/png;base6...\">"
+          },
+          {
+            "selector": ".transition-opacity",
+            "snippet": "<img src=\"/assets/images/ScrollDown.png\" srcset=\"/assets/images/ScrollDown.png 1x, /assets/images/ScrollDown@2x.png 2x\" class=\"cursor-pointer transition-opacity z-[1000] fixed bottom-3 right-3 left-a…"
+          },
+          {
+            "selector": ".inline-block > picture > img",
+            "snippet": "<img src=\"data:image/png;base6...\" srcset=\"data:image/png;base6...\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"faststream.network\"]",
+            "snippet": "<a class=\"cursor-pointer outline-none focus-visible:shadow-focus text-brand-rose\" href=\"https://faststream.network\" target=\"_blank\">FastStream Interactive Limited</a>"
+          },
+          {
+            "selector": "a[aria-label=\"learn more about cookies\"]",
+            "snippet": "<a aria-label=\"learn more about cookies\" role=\"button\" class=\"text-brand-callout\" href=\"https://cookiesandyou.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Learn more</a>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#header-link-roxi",
+            "snippet": "<a class=\"cursor-pointer outline-none focus-visible:shadow-focus header-link-roxi md:mr-2 w-auto min-w-[82px] lg:w-auto z-20\" id=\"header-link-roxi\" href=\"/us/\">"
+          },
+          {
+            "selector": ".inline-block",
+            "snippet": "<a class=\"cursor-pointer outline-none focus-visible:shadow-focus footer-link-home inline-block sm:hidden mb-8 md:mb-4\" href=\"/us/\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#rcc-confirm-button",
+            "snippet": "<button class=\"rounded-[10px] trans...\" id=\"rcc-confirm-button\" aria-label=\"Accept cookies\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en-us\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0dc01641e83f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "62639",
+          "etag": "W/\"73a4eadda94e61077f1a0c7be5ad0dee\"",
+          "last-modified": "Tue, 24 Nov 2026 16:34:57 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "0dc01641e83f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "62649",
+          "etag": "W/\"73a4eadda94e61077f1a0c7be5ad0dee\"",
+          "last-modified": "Tue, 24 Nov 2026 16:34:57 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "0dc01641e83f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "62657",
+          "etag": "W/\"73a4eadda94e61077f1a0c7be5ad0dee\"",
+          "last-modified": "Tue, 24 Nov 2026 16:34:57 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
