@@ -1,0 +1,409 @@
+{
+  "url": "https://www.porsche.com/",
+  "name": "www.porsche.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233298003,
+  "date": "2026-12-02T17:41:38.003Z",
+  "runId": "2026-12-02T17-32-23-614Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 33435,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 71,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.porsche.com/",
+    "finalUrl": "https://www.porsche.com/usa/?cs_redirect=1",
+    "redirect": {
+      "from": "https://www.porsche.com/",
+      "to": "https://www.porsche.com/usa?cs_redirect=1",
+      "chain": [
+        {
+          "url": "https://www.porsche.com/",
+          "status": 301
+        },
+        {
+          "url": "https://www.porsche.com/usa/?cs_redirect=1",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path+query",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1246,
+      "lcp": 7174,
+      "si": 5189,
+      "tbt": 212,
+      "tti": 11083,
+      "cls": 0.013,
+      "ttfb": 646,
+      "maxPotentialFid": 234,
+      "serverResponseTime": 32,
+      "networkRtt": 0.9,
+      "networkServerLatency": 194
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 68.4,
+      "resourceLoadDelay": 115.1,
+      "resourceLoadDuration": 101.5,
+      "elementRenderDelay": 314.8
+    },
+    "weight": {
+      "total": 6776889,
+      "requests": 184,
+      "mainDocument": 46831,
+      "byType": {
+        "total": {
+          "bytes": 6776889,
+          "requests": 184
+        },
+        "media": {
+          "bytes": 3790407,
+          "requests": 13
+        },
+        "image": {
+          "bytes": 1844548,
+          "requests": 53
+        },
+        "script": {
+          "bytes": 907858,
+          "requests": 89
+        },
+        "font": {
+          "bytes": 81077,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 71481,
+          "requests": 18
+        },
+        "document": {
+          "bytes": 48483,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 33035,
+          "requests": 7
+        },
+        "third-party": {
+          "bytes": 443242,
+          "requests": 18
+        }
+      },
+      "scripts": 89,
+      "stylesheets": 7,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 443242,
+      "mainThreadMs": 57.6,
+      "top": [
+        {
+          "entity": "storyblok.com",
+          "bytes": 205317,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 205317
+          },
+          "typedBytes": 205317
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 182995,
+          "mainThreadMs": 57.6,
+          "byType": {
+            "script": 182995
+          },
+          "typedBytes": 182995
+        },
+        {
+          "entity": "Usercentrics CMP",
+          "bytes": 53544,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 52840,
+            "image": 704
+          },
+          "typedBytes": 53544
+        },
+        {
+          "entity": "porsche.services",
+          "bytes": 1386,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 1386
+          },
+          "typedBytes": 1386
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3990.3,
+      "byGroup": {
+        "scriptEvaluation": 1651.6,
+        "other": 1171.5,
+        "paintCompositeRender": 546.7,
+        "styleLayout": 409,
+        "scriptParseCompile": 105,
+        "garbageCollection": 55.2,
+        "parseHTML": 51.2
+      },
+      "bootupMs": 1268.8,
+      "longTasks": 6,
+      "longestTaskMs": 234
+    },
+    "dom": {
+      "elements": 1154,
+      "depth": 19,
+      "maxChildren": 19
+    },
+    "waste": {
+      "unusedJsBytes": 235694,
+      "unusedCssBytes": 10435,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 151,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 659807.1875000001,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 28,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 796.2,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 67
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4321.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:41:50.625Z",
+      "runtimeMs": 9938.2
+    }
+  },
+  "field": {
+    "source": "crux",
+    "scope": "landing",
+    "url": "https://www.porsche.com/usa/?cs_redirect=1",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-03",
+      "last": "2026-11-30"
+    },
+    "metrics": {
+      "lcp": {
+        "p75": 1760,
+        "rating": "good",
+        "distribution": {
+          "good": 85,
+          "needsImprovement": 9,
+          "poor": 6.1
+        }
+      },
+      "rtt": {
+        "p75": 112,
+        "rating": null,
+        "distribution": {
+          "good": 50.1,
+          "needsImprovement": 44.4,
+          "poor": 5.5
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 97.8,
+          "needsImprovement": 1,
+          "poor": 1.2
+        }
+      },
+      "ttfb": {
+        "p75": 658,
+        "rating": "good",
+        "distribution": {
+          "good": 80.7,
+          "needsImprovement": 13.5,
+          "poor": 5.8
+        }
+      },
+      "fcp": {
+        "p75": 984,
+        "rating": "good",
+        "distribution": {
+          "good": 91.5,
+          "needsImprovement": 5.7,
+          "poor": 2.9
+        }
+      },
+      "inp": {
+        "p75": 188,
+        "rating": "good",
+        "distribution": {
+          "good": 77.3,
+          "needsImprovement": 16.9,
+          "poor": 5.9
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.11",
+      "source": "meta",
+      "raw": "Astro v7.4.11"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.11"
+      ],
+      "marks": [
+        "astro",
+        "vue",
+        "lit"
+      ],
+      "markVersions": {
+        "vue": "3.5.45",
+        "lit": "3.3.1"
+      }
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 2,
+    "passes": 1033,
+    "incomplete": 14,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "uc-layer2 uc-p-heading h2",
+            "snippet": "<h2 class=\"root\"><slot></slot></h2>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p-header p-country-recommender .text-2xs",
+            "snippet": "<div class=\"text-2xs ml-1 grid flex-wrap sm:ml-2\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6bba2de71c82",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 15:45:08 GMT"
+        }
+      },
+      {
+        "hash": "6bba2de71c82",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 15:45:08 GMT"
+        }
+      },
+      {
+        "hash": "6bba2de71c82",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 15:45:08 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
