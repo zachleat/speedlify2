@@ -1,0 +1,402 @@
+{
+  "url": "https://tommyparker.co.uk/",
+  "name": "tommyparker.co.uk",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233044609,
+  "date": "2026-12-02T17:37:24.609Z",
+  "runId": "2026-12-02T17-32-22-370Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 237878,
+  "error": null,
+  "variance": {
+    "min": 55,
+    "max": 62,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tommyparker.co.uk/",
+    "finalUrl": "https://www.tommyparker.co.uk/",
+    "redirect": {
+      "from": "https://tommyparker.co.uk/",
+      "to": "https://www.tommyparker.co.uk/",
+      "chain": [
+        {
+          "url": "https://tommyparker.co.uk/",
+          "status": 308
+        },
+        {
+          "url": "https://www.tommyparker.co.uk/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        308
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 62,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1858,
+      "lcp": 6808,
+      "si": 2955,
+      "tbt": 517,
+      "tti": 7101,
+      "cls": 0,
+      "ttfb": 628,
+      "maxPotentialFid": 833,
+      "serverResponseTime": 20,
+      "networkRtt": 41.2,
+      "networkServerLatency": 193.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 53.2,
+      "resourceLoadDelay": 13.6,
+      "resourceLoadDuration": 79.5,
+      "elementRenderDelay": 55.2
+    },
+    "weight": {
+      "total": 20636584,
+      "requests": 230,
+      "mainDocument": 35332,
+      "byType": {
+        "total": {
+          "bytes": 20636584,
+          "requests": 230
+        },
+        "other": {
+          "bytes": 13396021,
+          "requests": 174
+        },
+        "image": {
+          "bytes": 5964093,
+          "requests": 30
+        },
+        "media": {
+          "bytes": 660003,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 414512,
+          "requests": 19
+        },
+        "font": {
+          "bytes": 152909,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 35332,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 13714,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 18117456,
+          "requests": 190
+        }
+      },
+      "scripts": 19,
+      "stylesheets": 1,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 18117456,
+      "mainThreadMs": 6.9,
+      "top": [
+        {
+          "entity": "mux.com",
+          "bytes": 18078090,
+          "mainThreadMs": 3.8,
+          "byType": {
+            "other": 13186198,
+            "image": 4891892
+          },
+          "typedBytes": 18078090
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 26364,
+          "mainThreadMs": 3.1,
+          "byType": {
+            "script": 26364
+          },
+          "typedBytes": 26364
+        },
+        {
+          "entity": "Mux",
+          "bytes": 13002,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 13002
+          },
+          "typedBytes": 13002
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 33808.9,
+      "byGroup": {
+        "scriptEvaluation": 15537,
+        "other": 8785.3,
+        "styleLayout": 8347.5,
+        "parseHTML": 468.4,
+        "paintCompositeRender": 459.4,
+        "garbageCollection": 196.9,
+        "scriptParseCompile": 14.3
+      },
+      "bootupMs": 15507.2,
+      "longTasks": 3,
+      "longestTaskMs": 833
+    },
+    "dom": {
+      "elements": 9486,
+      "depth": 23,
+      "maxChildren": 50
+    },
+    "waste": {
+      "unusedJsBytes": 139701,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 494006.7999999999,
+      "poorlyCachedCount": 17
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 780.4,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 55
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4217,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:38:42.407Z",
+      "runtimeMs": 77555.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.12",
+      "source": "meta",
+      "raw": "Astro v7.4.12"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.12"
+      ],
+      "marks": [
+        "astro",
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::kc99z-1796233278724-8c450c3bbd7b"
+    },
+    "violations": 9,
+    "passes": 2255,
+    "incomplete": 98,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 5,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[alt=\"Bears nearby\"]",
+            "snippet": "<img src=\"/_astro/TommyParker_...\" srcset=\"/_astro/TommyParker_...\" alt=\"Bears nearby\" sizes=\"(max-width: 640px) 1...\" loading=\"eager\" decoding=\"async\" width=\"2500\" height=\"3126\">"
+          },
+          {
+            "selector": "img[alt=\"Carib grackles\"]",
+            "snippet": "<img src=\"/_astro/TommyParker_...\" srcset=\"/_astro/TommyParker_...\" alt=\"Carib grackles\" sizes=\"(max-width: 640px) 1...\" loading=\"eager\" decoding=\"async\" width=\"2500\" height=\"3962\">"
+          },
+          {
+            "selector": "img[alt=\"Wistman’s Wood\"]",
+            "snippet": "<img src=\"/_astro/TommyParker_...\" srcset=\"/_astro/TommyParker_...\" alt=\"Wistman’s Wood\" sizes=\"(max-width: 640px) 1...\" loading=\"lazy\" decoding=\"async\" width=\"2500\" height=\"1064\" class=\"absolute ins…"
+          },
+          {
+            "selector": "img[alt=\"Bee watching\"]",
+            "snippet": "<img src=\"/_astro/TommyParker_...\" srcset=\"/_astro/TommyParker_...\" alt=\"Bee watching\" sizes=\"(max-width: 640px) 1...\" loading=\"lazy\" decoding=\"async\" width=\"2500\" height=\"833\" class=\"absolute inset-…"
+          },
+          {
+            "selector": "img[alt=\"Granola Calculator\"]",
+            "snippet": "<img src=\"/_astro/TommyParker_...\" srcset=\"/_astro/TommyParker_...\" alt=\"Granola Calculator\" sizes=\"(max-width: 640px) 1...\" loading=\"lazy\" decoding=\"async\" width=\"2500\" height=\"3126\" class=\"absolute…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".filter-toggle",
+            "snippet": "<button type=\"button\" data-category=\"All\" aria-label=\"Show filters\" class=\"filter-btn small-tex...\" aria-expanded=\"false\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"campus-safety\"] > .thumbnail-image-container.relative.overflow-hidden > .rounded-sm.h-full.w-full > mux-player media-theme media-controller[mediabuffered=\"0:3.75\"][mediaseekable=\"0:3.75\"][mediaduration=\"3.749999\"]",
+            "snippet": "<media-controller part=\"controller\" defaultstreamtype=\"on-demand\" breakpoints=\"sm:470\" defaultsubtitles=\"\" keyboardforwardseeko...=\"10\" keyboardbackwardseek...=\"10\" exportparts=\"layer, media-layer, .…"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" class=\"swup-enabled\" style=\"--nav-height: 48px; --footer-height: 514px;\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".flex-row",
+            "snippet": "<div class=\"flex flex-row gap-8 items-center pointer-events-auto\" data-astro-cid-yxete6jp=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "00931b97fbda",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "833535",
+          "etag": "W/\"417761789fca53cd6ebbdb21bc9c31ba\"",
+          "last-modified": "Mon, 23 Nov 2026 02:05:10 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "00931b97fbda",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "833611",
+          "etag": "W/\"417761789fca53cd6ebbdb21bc9c31ba\"",
+          "last-modified": "Mon, 23 Nov 2026 02:05:10 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "00931b97fbda",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "833689",
+          "etag": "W/\"417761789fca53cd6ebbdb21bc9c31ba\"",
+          "last-modified": "Mon, 23 Nov 2026 02:05:10 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
