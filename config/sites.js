@@ -83,6 +83,16 @@ const EXTRA_COMMUNITY = [
 	"https://open-wc.org/",
 	"https://www.ryzokuken.dev/",
 ];
+
+/*
+ * Confirmed site moves whose redirect measurement never learned, mapping the
+ * current URL to the old one so the pre-move history folds in instead of
+ * orphaning. darekkay.com 301s to dariuszwinkler.com but left the community
+ * list before the alias was recorded.
+ */
+const SITE_MOVES = [
+	{ url: "https://dariuszwinkler.com/", previousUrls: ["https://darekkay.com/"] },
+];
 const EMERITUS = [...new Set([...emeritus.urls, ...EXTRA_EMERITUS])];
 
 /**
@@ -966,9 +976,12 @@ export default {
 			// The automatic path still works alongside this: a site measured as a
 			// different generator is moved by requireGenerator below, no editing
 			// needed. This is for the cases measurement cannot see.
-			sites: [...new Set([...community.urls, ...EXTRA_COMMUNITY])]
-				.filter((url) => !STARTERS.includes(url) && !EMERITUS.includes(url))
-				.map((url) => ({ url })),
+			sites: [
+				...[...new Set([...community.urls, ...EXTRA_COMMUNITY])]
+					.filter((url) => !STARTERS.includes(url) && !EMERITUS.includes(url))
+					.map((url) => ({ url })),
+				...SITE_MOVES,
+			],
 		},
 
 		"11ty-starters": {
