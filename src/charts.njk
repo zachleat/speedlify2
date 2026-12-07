@@ -23,7 +23,7 @@ title: Charts
 	of the list instead of leaving a link to a section that is not on the page.
 #}
 {% set toc = [] %}
-{% if sites.versionShift %}{% set toc = (toc.push({ id: "lighthouse-version", label: "Lighthouse Version" }), toc) %}{% endif %}
+{% if sites.versionShifts %}{% set toc = (toc.push({ id: "lighthouse-version", label: "Lighthouse Version" }), toc) %}{% endif %}
 {% if sites.lcpScatter %}{% set toc = (toc.push({ id: "weight-lcp", label: "Page Weight" }), toc) %}{% endif %}
 {% if sites.jsScatter %}{% set toc = (toc.push({ id: "js-lcp", label: "JavaScript Weight" }), toc) %}{% endif %}
 {% if sites.ttfbScatter %}{% set toc = (toc.push({ id: "ttfb-lcp", label: "Time to First Byte" }), toc) %}{% endif %}
@@ -38,9 +38,8 @@ title: Charts
 
 {{ contents(toc) }}
 
-{% if sites.versionShift %}
-{% set vs = sites.versionShift %}
-<section class="group" id="lighthouse-version">
+{% for vs in sites.versionShifts %}
+<section class="group" id="{{ "lighthouse-version" if loop.first else "lighthouse-" + vs.from + "-" + vs.to }}">
 	<div class="group-head">
 		<h2>Lighthouse {{ vs.from }} vs {{ vs.to }} <span class="tag">{{ vs.count | num }} sites</span></h2>
 	</div>
@@ -58,7 +57,7 @@ title: Charts
 
 	{{ sankeyfigure(vs.sankey, vs.from, vs.to, "Performance score color on Lighthouse " + vs.from + " flowing to " + vs.to + " for " + (vs.count | num) + " sites: " + (vs.improved | num) + " moved to a better color and " + (vs.worsened | num) + " to a worse one.") }}
 </section>
-{% endif %}
+{% endfor %}
 
 {% if sites.lcpScatter %}
 {% set plot = sites.lcpScatter %}
