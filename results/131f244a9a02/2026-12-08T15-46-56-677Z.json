@@ -1,0 +1,279 @@
+{
+  "url": "https://jcrt.org/",
+  "name": "jcrt.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796744816677,
+  "date": "2026-12-08T15:46:56.677Z",
+  "runId": "2026-12-08T15-37-58-160Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 42338,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 75,
+    "max": 99,
+    "spread": 24,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://jcrt.org/",
+    "finalUrl": "https://jcrt.org/",
+    "redirect": null,
+    "statusCode": "error",
+    "scores": {
+      "performance": 75,
+      "accessibility": 93,
+      "best-practices": 92,
+      "seo": 50,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 984,
+      "lcp": 984,
+      "si": 1321,
+      "tbt": 1381,
+      "tti": 5531,
+      "cls": 0,
+      "ttfb": 487,
+      "maxPotentialFid": 520,
+      "serverResponseTime": 33,
+      "networkRtt": 6.1,
+      "networkServerLatency": 37.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 64.7,
+      "elementRenderDelay": 387.1
+    },
+    "weight": {
+      "total": 2203544,
+      "requests": 17,
+      "mainDocument": 5313,
+      "byType": {
+        "total": {
+          "bytes": 2202963,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 1742095,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 235310,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 223833,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 1725,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1811623,
+          "requests": 5
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 28404,
+      "mainThreadMs": 14.8,
+      "top": [
+        {
+          "entity": "cloudflare.com",
+          "bytes": 28404,
+          "mainThreadMs": 14.8,
+          "byType": {
+            "script": 28404
+          },
+          "typedBytes": 28404
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2383.9,
+      "byGroup": {
+        "scriptEvaluation": 2028.4,
+        "other": 218.2,
+        "scriptParseCompile": 54.9,
+        "garbageCollection": 37.1,
+        "styleLayout": 28.6,
+        "parseHTML": 8.7,
+        "paintCompositeRender": 7.8
+      },
+      "bootupMs": 2080.2,
+      "longTasks": 9,
+      "longestTaskMs": 520
+    },
+    "dom": {
+      "elements": 36,
+      "depth": 8,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 45995,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 21,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "meta-refresh",
+          "title": "The document uses `<meta http-equiv=\"refresh\">`",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 3,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "weight": 4.043478260869565,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has unsuccessful HTTP status code",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 787.2,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.7.0",
+      "benchmarkIndex": 2458,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T15:47:06.052Z",
+      "runtimeMs": 13107.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a66ce8cc593cbf8b-ATL",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.1",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "800a7ba38c6b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "33559",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "cba156eb4008",
+        "nonce": "f243d2e5064d",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
