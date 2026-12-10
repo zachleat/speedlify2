@@ -653,6 +653,7 @@ export default {
 		"/zachleat.com/": "/group/zachleat/",
 		"/sample/": "/site/www-speedlify-dev/",
 		"/eleventy-starters/": "/group/11ty-starters/",
+		"/charts/": "/stats/",
 	},
 
 	groups: {
@@ -874,7 +875,7 @@ export default {
 			// putting their own pages on it reads as marking your own homework.
 			// They still rank normally here and in the global leaderboard.
 			excludeFromPerfectScores: true,
-			// Kept off /charts/ for the same reason.
+			// Kept off /stats/ for the same reason.
 			excludeFromCharts: true,
 			name: "zachleat",
 			enabled: true,
@@ -1024,7 +1025,7 @@ export default {
 			// crowd out the real sites the board exists to show. They still rank
 			// normally on their own category page and in the global leaderboard.
 			excludeFromPerfectScores: true,
-			// Kept off /charts/: near-identical boilerplates would pull every distribution toward one point.
+			// Kept off /stats/: near-identical boilerplates would pull every distribution toward one point.
 			excludeFromCharts: true,
 
 			// Same reasoning as the community list above: a starter emits no

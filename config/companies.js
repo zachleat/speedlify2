@@ -1,5 +1,5 @@
 /**
- * Company headcount, for the "Employees vs LCP" chart on /charts/.
+ * Company headcount, for the "Employees vs LCP" chart on /stats/.
  *
  * Hand-maintained on purpose. Wikidata was the obvious automated source and it
  * does not hold up: it covers 22 of the 26 Big Tech sites but only 2 of the 20

@@ -155,7 +155,7 @@
 		the point: 155 perfect against 1,261 CrUX has never heard of.
 	#}
 	{#
-		Two thumbnails of the charts on /charts/, over this set's own sites.
+		Two thumbnails of the charts on /stats/, over this set's own sites.
 
 		A macro because they are the same picture of different columns — no axes,
 		no labels, no hit targets, none of which survive at 240px. The shape is the
@@ -213,7 +213,7 @@
 		eight charts there, and landing on the first one leaves a reader who
 		clicked the second thumbnail to go looking for what they just pointed at.
 	#}
-	<a class="stat-chart" href="/charts/#{{ anchor }}"
+	<a class="stat-chart" href="/stats/#{{ anchor }}"
 		{# Axis names lead in DOM order so the name contains the SVG's visible text (axe label-content-name-mismatch). #}
 		aria-label="{{ xTitle }}, {{ yTitle }}: {{ mini.count | num }} {{ mini.count | plural('site') }} — see the full chart">
 		<svg viewBox="0 0 {{ mini.w }} {{ mini.h }}" aria-hidden="true" focusable="false">

@@ -260,6 +260,7 @@ pre code { font-size: inherit; }
 
 .group { margin-bottom: 3rem; }
 .group-head { margin-bottom: 0.9rem; }
+.group > .group { margin-block: 2rem 0; }
 /*
  * One size for every top-level section heading on the home page. The three on
  * the right had no rule at all and were taking the browser's default 1.5em,
@@ -268,6 +269,7 @@ pre code { font-size: inherit; }
 .group-head h2,
 .redirects > h2,
 .orphans > h2 { margin: 0 0 0.15rem; font-size: 1.2rem; letter-spacing: -0.01em; }
+.group-head h3 { margin: 0 0 0.15rem; font-size: 1em; }
 .group-head h2 a { color: var(--text); text-decoration: none; }
 .group-head h2 a:hover { color: var(--accent); }
 
@@ -1113,7 +1115,7 @@ fieldset[disabled] select {
 	 * Out of the layout until it is wanted.
 	 *
 	 * These cards are absolutely positioned but were still being laid out, and
-	 * there are 1,304 of them on /charts/. The ones anchored to dots on the right
+	 * there are 1,304 of them on /stats/. The ones anchored to dots on the right
 	 * of a plot stick out past their frame, which at 375px made the page itself
 	 * 492px wide and scrollable sideways — an overflow with no visible cause,
 	 * since every card producing it was at zero opacity.

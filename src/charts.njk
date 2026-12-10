@@ -1,11 +1,11 @@
 ---
 layout: base.njk
-permalink: /charts/index.html
-title: Charts
+permalink: /stats/index.html
+title: Stats
 ---
 
 <header class="detail-head">
-	<h2 class="page-hed">Charts</h2>
+	<h2 class="page-hed">Stats</h2>
 	<p class="lede">
 		{%- set chartExcluded = [] %}
 		{%- for g in sites.groups %}{% if g.excludeFromCharts %}{% set chartExcluded = (chartExcluded.push(g.name), chartExcluded) %}{% endif %}{% endfor %}
@@ -23,7 +23,7 @@ title: Charts
 	of the list instead of leaving a link to a section that is not on the page.
 #}
 {% set toc = [] %}
-{% if sites.versionShifts %}{% set toc = (toc.push({ id: "lighthouse-version", label: "Lighthouse Version" }), toc) %}{% endif %}
+{% if sites.lighthouseVersions or sites.versionShifts %}{% set toc = (toc.push({ id: "lighthouse-versions", label: "Lighthouse Versions" }), toc) %}{% endif %}
 {% if sites.lcpScatter %}{% set toc = (toc.push({ id: "weight-lcp", label: "Page Weight" }), toc) %}{% endif %}
 {% if sites.jsScatter %}{% set toc = (toc.push({ id: "js-lcp", label: "JavaScript Weight" }), toc) %}{% endif %}
 {% if sites.ttfbScatter %}{% set toc = (toc.push({ id: "ttfb-lcp", label: "Time to First Byte" }), toc) %}{% endif %}
@@ -38,26 +38,57 @@ title: Charts
 
 {{ contents(toc) }}
 
-{% for vs in sites.versionShifts %}
-<section class="group" id="{{ "lighthouse-version" if loop.first else "lighthouse-" + vs.from + "-" + vs.to }}">
+{% if sites.lighthouseVersions or sites.versionShifts %}
+<section class="group" id="lighthouse-versions">
 	<div class="group-head">
-		<h2>Lighthouse {{ vs.from }} vs {{ vs.to }} <span class="tag">{{ vs.count | num }} sites</span></h2>
+		<h2>Lighthouse Versions</h2>
 	</div>
-	<p class="muted small">
-		Each site&rsquo;s last Performance score on Lighthouse {{ vs.from }} against its
-		first on {{ vs.to }}. {{ (vs.improved + vs.worsened) | num }} circles changed color:
-		<strong>{{ vs.improved | num }}</strong> for the better and {{ vs.worsened | num }} for the worse.
-	</p>
+	{% if sites.lighthouseVersions %}
+	<p class="muted small">Successful measurements on each version across all history, for every site, and how many sites have that version as their newest measurement.</p>
+	<div class="table-scroll">
+	<table class="grid compact">
+		<thead>
+			<tr>
+				<th class="col-site">Version</th>
+				<th>Measurements</th>
+				<th>Sites (newest)</th>
+			</tr>
+		</thead>
+		<tbody>
+		{% for v in sites.lighthouseVersions %}
+			<tr>
+				<td class="col-site">{{ v.version }}</td>
+				<td class="num">{{ v.measurements | num }}</td>
+				<td class="num{% if not v.sites %} muted{% endif %}">{{ v.sites | num }}</td>
+			</tr>
+		{% endfor %}
+		</tbody>
+	</table>
+	</div>
+	{% endif %}
+	{% for vs in sites.versionShifts %}
+	<section class="group" id="lighthouse-{{ vs.from }}-{{ vs.to }}">
+		<div class="group-head">
+			<h3>Lighthouse {{ vs.from }} vs {{ vs.to }} <span class="tag">{{ vs.count | num }} sites</span></h3>
+		</div>
+		<p class="muted small">
+			Each site&rsquo;s last Performance score on Lighthouse {{ vs.from }} against its
+			first on {{ vs.to }}. {{ (vs.improved + vs.worsened) | num }} circles changed color:
+			<strong>{{ vs.improved | num }}</strong> for the better and {{ vs.worsened | num }} for the worse.
+		</p>
 
-	<p class="muted small">
-		Scores went up on {{ vs.up | num }} sites, down on {{ vs.down | num }} and held on
-		{{ vs.same | num }}, a mean change of {{ "+" if vs.mean > 0 }}{{ vs.mean }} points.
-		{{ vs.steady }}% changed less than two points.
-	</p>
+		<p class="muted small">
+			Scores went up on {{ vs.up | num }} sites, down on {{ vs.down | num }} and held on
+			{{ vs.same | num }}, a mean change of {{ "+" if vs.mean > 0 }}{{ vs.mean }} points.
+			{{ vs.steady }}% changed less than two points.
+		</p>
 
-	{{ sankeyfigure(vs.sankey, vs.from, vs.to, "Performance score color on Lighthouse " + vs.from + " flowing to " + vs.to + " for " + (vs.count | num) + " sites: " + (vs.improved | num) + " moved to a better color and " + (vs.worsened | num) + " to a worse one.") }}
+		{{ sankeyfigure(vs.sankey, vs.from, vs.to, "Performance score color on Lighthouse " + vs.from + " flowing to " + vs.to + " for " + (vs.count | num) + " sites: " + (vs.improved | num) + " moved to a better color and " + (vs.worsened | num) + " to a worse one.") }}
+	</section>
+	{% endfor %}
 </section>
-{% endfor %}
+{% endif %}
+
 
 {% if sites.lcpScatter %}
 {% set plot = sites.lcpScatter %}

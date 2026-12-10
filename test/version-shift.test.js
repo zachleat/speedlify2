@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 
-import { buildVersionShifts } from "../lib/report.js";
+import { buildLighthouseVersions, buildVersionShifts } from "../lib/report.js";
 
 const site = (...runs) => ({ history: runs.map(([lh, performance], t) => ({ t, lh, performance })) });
 
@@ -53,4 +53,18 @@ test("pairs a version with the one most sites upgraded from", () => {
 	]);
 
 	assert.deepEqual(shifts.map((s) => [s.from, s.to, s.count]), [["13.6.0", "13.7.0", 2]]);
+});
+
+test("counts measurements per Lighthouse version and sites on each as their newest", () => {
+	const current = (version, lighthouseRuns) => ({ lighthouseRuns, latest: { lab: { environment: { lighthouseVersion: version } } } });
+	assert.deepEqual(buildLighthouseVersions([
+		current("13.10.0", { "13.4.1": 5, "13.10.0": 2 }),
+		current("13.4.1", { "13.4.1": 3 }),
+		{ lighthouseRuns: { "13.6.0": 1 }, latest: null },
+	]), [
+		{ version: "13.10.0", measurements: 2, sites: 1 },
+		{ version: "13.6.0", measurements: 1, sites: 0 },
+		{ version: "13.4.1", measurements: 8, sites: 1 },
+	]);
+	assert.equal(buildLighthouseVersions([]), null);
 });
