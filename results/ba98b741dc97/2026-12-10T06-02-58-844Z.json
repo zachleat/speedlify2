@@ -1,0 +1,406 @@
+{
+  "url": "https://www.meta.com/",
+  "name": "Meta",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796882578844,
+  "date": "2026-12-10T06:02:58.844Z",
+  "runId": "2026-12-10T05-47-20-703Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 199582,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 34,
+    "max": 35,
+    "spread": 1,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.meta.com/",
+    "finalUrl": "https://www.meta.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 34,
+      "accessibility": 100,
+      "best-practices": 50,
+      "seo": 92,
+      "agentic-browsing": 89
+    },
+    "timings": {
+      "fcp": 4643,
+      "lcp": 4801,
+      "si": 7940,
+      "tbt": 1621,
+      "tti": 22057,
+      "cls": 0.141,
+      "ttfb": 518,
+      "maxPotentialFid": 518,
+      "serverResponseTime": 331,
+      "networkRtt": 19.9,
+      "networkServerLatency": 68.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 342.8,
+      "resourceLoadDelay": 17.7,
+      "resourceLoadDuration": 83.4,
+      "elementRenderDelay": 495.8
+    },
+    "weight": {
+      "total": 6933186,
+      "requests": 159,
+      "mainDocument": 144939,
+      "byType": {
+        "total": {
+          "bytes": 6933186,
+          "requests": 148
+        },
+        "script": {
+          "bytes": 2872346,
+          "requests": 73
+        },
+        "media": {
+          "bytes": 2537274,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 646201,
+          "requests": 20
+        },
+        "stylesheet": {
+          "bytes": 435611,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 213018,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 169539,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 59197,
+          "requests": 40
+        },
+        "third-party": {
+          "bytes": 6725803,
+          "requests": 114
+        }
+      },
+      "scripts": 84,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 6214806,
+      "mainThreadMs": 1372.5,
+      "top": [
+        {
+          "entity": "Facebook",
+          "bytes": 6214541,
+          "mainThreadMs": 1372.5,
+          "byType": {
+            "script": 2383748,
+            "stylesheet": 431585,
+            "media": 2537274,
+            "image": 646138,
+            "font": 213018,
+            "other": 2778
+          },
+          "typedBytes": 6214541
+        },
+        {
+          "entity": "conversionsapigateway.com",
+          "bytes": 265,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 265
+          },
+          "typedBytes": 265
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8782.8,
+      "byGroup": {
+        "scriptEvaluation": 5199,
+        "other": 1932.8,
+        "scriptParseCompile": 760.1,
+        "styleLayout": 382.7,
+        "garbageCollection": 281.1,
+        "parseHTML": 145.9,
+        "paintCompositeRender": 81.2
+      },
+      "bootupMs": 5458.1,
+      "longTasks": 20,
+      "longestTaskMs": 518
+    },
+    "dom": {
+      "elements": 1563,
+      "depth": 34,
+      "maxChildren": 115
+    },
+    "waste": {
+      "unusedJsBytes": 1218009,
+      "unusedCssBytes": 413229,
+      "legacyJsBytes": 35004,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2885,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 3477292.383333334,
+      "poorlyCachedCount": 22
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 32,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 4
+        },
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 9
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 4,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 76
+    },
+    "environment": {
+      "lighthouseVersion": "13.7.0",
+      "benchmarkIndex": 3477,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-10T06:03:00.023Z",
+      "runtimeMs": 38187
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 638.3,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1695.7,
+    "elementRenderDelay": 2693.3
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-10",
+      "last": "2026-12-07"
+    },
+    "metrics": {
+      "lcp": {
+        "p75": 3329,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 59.9,
+          "needsImprovement": 22.9,
+          "poor": 17.2
+        }
+      },
+      "rtt": {
+        "p75": 183,
+        "rating": null,
+        "distribution": {
+          "good": 32.6,
+          "needsImprovement": 53.8,
+          "poor": 13.7
+        }
+      },
+      "cls": {
+        "p75": 0.18,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 44.6,
+          "needsImprovement": 38.5,
+          "poor": 17
+        }
+      },
+      "ttfb": {
+        "p75": 1470,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 46.7,
+          "needsImprovement": 35.1,
+          "poor": 18.2
+        }
+      },
+      "fcp": {
+        "p75": 3151,
+        "rating": "poor",
+        "distribution": {
+          "good": 42.8,
+          "needsImprovement": 30,
+          "poor": 27.2
+        }
+      },
+      "inp": {
+        "p75": 596,
+        "rating": "poor",
+        "distribution": {
+          "good": 44.5,
+          "needsImprovement": 27,
+          "poor": 28.5
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 3,
+    "passes": 1971,
+    "incomplete": 103,
+    "violationRules": 2,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[data-logging-label=\"holiday_26_10_day_break_toast\"]",
+            "snippet": "<a data-logging-label=\"holiday_26_10_day_br...\" aria-label=\"Explore the gift gui...\" class=\"x1i10hfl x1qjc9v5 xj...\" href=\"/gift-guide/\" role=\"link\" tabindex=\"0\" target=\"_self\">"
+          },
+          {
+            "selector": ".x10muauk.x1yvbtxp.x1dshhg4 > .xm5vtmc.x1k03ns3.xrm2kyc > p:nth-child(1) > .x1uhb9sk.x1bvjpef[href$=\"parent-info/\"]",
+            "snippet": "<a aria-label=\"Click to learn more ...\" class=\"x1i10hfl x1qjc9v5 xj...\" href=\"/quest/parent-info/\" role=\"link\" tabindex=\"0\" target=\"_self\" data-qm-allow=\"public-product\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport-large",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Users should be able to zoom and scale the text up to 500%",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=2,shrink-to-fit=no\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a5d5f0b28357",
+        "nonce": "0bfe45b0c991",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "d4f380acf632",
+        "nonce": "820b5e5e4977",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8c6bba22212c",
+        "nonce": "b77561c1b896",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "361c963df6ba",
+        "nonce": "532794dfe236",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
