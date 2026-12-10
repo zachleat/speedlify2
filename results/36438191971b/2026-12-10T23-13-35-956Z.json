@@ -1,0 +1,312 @@
+{
+  "url": "https://www.lyonspsychologicalservices.com/",
+  "name": "lyonspsychologicalservices.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796944415956,
+  "date": "2026-12-10T23:13:35.956Z",
+  "runId": "2026-12-10T22-59-15-643Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 27893,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 64,
+    "max": 83,
+    "spread": 19,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.lyonspsychologicalservices.com/",
+    "finalUrl": "https://www.lyonspsychologicalservices.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 64,
+      "accessibility": 90,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2363,
+      "lcp": 19789,
+      "si": 8217,
+      "tbt": 26,
+      "tti": 20711,
+      "cls": 0,
+      "ttfb": 964,
+      "maxPotentialFid": 102,
+      "serverResponseTime": 384,
+      "networkRtt": 20.4,
+      "networkServerLatency": 363.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 446,
+      "resourceLoadDelay": 177.9,
+      "resourceLoadDuration": 548.6,
+      "elementRenderDelay": 122.7
+    },
+    "weight": {
+      "total": 5437370,
+      "requests": 54,
+      "mainDocument": 49859,
+      "byType": {
+        "total": {
+          "bytes": 5435379,
+          "requests": 52
+        },
+        "image": {
+          "bytes": 4994724,
+          "requests": 29
+        },
+        "font": {
+          "bytes": 309686,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 56428,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 49859,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 20704,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 3978,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 365648,
+          "requests": 14
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 4,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 365243,
+      "mainThreadMs": 11.8,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 233057,
+          "mainThreadMs": 1.8,
+          "byType": {
+            "stylesheet": 17334,
+            "font": 215723
+          },
+          "typedBytes": 233057
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 97333,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 3370,
+            "font": 93963
+          },
+          "typedBytes": 97333
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 21233,
+          "mainThreadMs": 3,
+          "byType": {
+            "script": 21233
+          },
+          "typedBytes": 21233
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 6.3,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        },
+        {
+          "entity": "startbootstrap.com",
+          "bytes": 3142,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "script": 3142
+          },
+          "typedBytes": 3142
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1066.4,
+      "byGroup": {
+        "other": 515.1,
+        "scriptEvaluation": 268.7,
+        "styleLayout": 151,
+        "parseHTML": 55.9,
+        "paintCompositeRender": 51.4,
+        "scriptParseCompile": 13,
+        "garbageCollection": 11.3
+      },
+      "bootupMs": 230.2,
+      "longTasks": 3,
+      "longestTaskMs": 134
+    },
+    "dom": {
+      "elements": 498,
+      "depth": 14,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 51753,
+      "legacyJsBytes": 10483,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 7075,
+      "renderBlockingMs": 1780,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 4511.9,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 23,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "skip-link",
+          "title": "Skip links are not focusable.",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 35
+    },
+    "environment": {
+      "lighthouseVersion": "13.8.0",
+      "benchmarkIndex": 3003,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-10T23:13:37.133Z",
+      "runtimeMs": 8107.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a67ff17a8ebcf370-MSP",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.1",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "838247bd5d5c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "b6f7ac3a9506",
+        "nonce": "17aade2c612d",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
