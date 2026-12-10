@@ -61,10 +61,17 @@ test("counts measurements per Lighthouse version and sites on each as their newe
 		current("13.10.0", { "13.4.1": 5, "13.10.0": 2 }),
 		current("13.4.1", { "13.4.1": 3 }),
 		{ lighthouseRuns: { "13.6.0": 1 }, latest: null },
-	]), [
+	], null), [
 		{ version: "13.10.0", measurements: 2, sites: 1 },
 		{ version: "13.6.0", measurements: 1, sites: 0 },
 		{ version: "13.4.1", measurements: 8, sites: 1 },
 	]);
 	assert.equal(buildLighthouseVersions([]), null);
+});
+
+test("lists the installed Lighthouse version before it has measurements", () => {
+	assert.deepEqual(buildLighthouseVersions([{ lighthouseRuns: { "13.7.0": 4 }, latest: null }], "13.8.0"), [
+		{ version: "13.8.0", measurements: 0, sites: 0 },
+		{ version: "13.7.0", measurements: 4, sites: 0 },
+	]);
 });

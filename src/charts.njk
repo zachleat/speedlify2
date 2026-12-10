@@ -58,7 +58,7 @@ title: Stats
 		{% for v in sites.lighthouseVersions %}
 			<tr>
 				<td class="col-site">{{ v.version }}</td>
-				<td class="num">{{ v.measurements | num }}</td>
+				<td class="num{% if not v.measurements %} muted{% endif %}">{{ v.measurements | num }}</td>
 				<td class="num{% if not v.sites %} muted{% endif %}">{{ v.sites | num }}</td>
 			</tr>
 		{% endfor %}
