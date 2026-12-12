@@ -1,0 +1,372 @@
+{
+  "url": "https://surma.dev/",
+  "name": "surma.dev",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797055738342,
+  "date": "2026-12-12T06:08:58.342Z",
+  "runId": "2026-12-12T05-56-40-248Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 18270,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 98,
+    "max": 98,
+    "spread": 0,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://surma.dev/",
+    "finalUrl": "https://surma.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 83,
+      "best-practices": 100,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 915,
+      "lcp": 2415,
+      "si": 1450,
+      "tbt": 0,
+      "tti": 2415,
+      "cls": 0.008,
+      "ttfb": 615,
+      "maxPotentialFid": 41,
+      "serverResponseTime": 21,
+      "networkRtt": 0.1,
+      "networkServerLatency": 16.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 22.6,
+      "elementRenderDelay": 145.5
+    },
+    "weight": {
+      "total": 190632,
+      "requests": 24,
+      "mainDocument": 4540,
+      "byType": {
+        "total": {
+          "bytes": 190632,
+          "requests": 23
+        },
+        "font": {
+          "bytes": 145757,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 16655,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 15907,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 7110,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 4540,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 663,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10566,
+          "requests": 4
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 10566,
+      "mainThreadMs": 7.5,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 7.5,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 219,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 219
+          },
+          "typedBytes": 219
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 472,
+      "byGroup": {
+        "other": 242.4,
+        "styleLayout": 133.3,
+        "scriptEvaluation": 68.8,
+        "paintCompositeRender": 16,
+        "parseHTML": 8.6,
+        "scriptParseCompile": 2.9
+      },
+      "bootupMs": 31.6,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 121,
+      "depth": 6,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 4138.8,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 14,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.8.0",
+      "benchmarkIndex": 2911.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-12T06:09:10.432Z",
+      "runtimeMs": 5326.9
+    }
+  },
+  "field": {
+    "source": "crux",
+    "scope": "origin",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-13",
+      "last": "2026-12-10"
+    },
+    "metrics": {
+      "rtt": {
+        "p75": 162,
+        "rating": null,
+        "distribution": {
+          "good": 40.7,
+          "needsImprovement": 52.8,
+          "poor": 6.5
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 98.8,
+          "needsImprovement": 0,
+          "poor": 1.2
+        }
+      },
+      "ttfb": {
+        "p75": 1196,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 51.7,
+          "needsImprovement": 41.2,
+          "poor": 7.1
+        }
+      },
+      "fcp": {
+        "p75": 1838,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 74.8,
+          "needsImprovement": 20.3,
+          "poor": 4.9
+        }
+      },
+      "lcp": {
+        "p75": 2234,
+        "rating": "good",
+        "distribution": {
+          "good": 77.5,
+          "needsImprovement": 17.6,
+          "poor": 5
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 2
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a68a8f274f8212c6-IAD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01M9MDXD4KYP55AMWDG1QJ6WNX"
+    },
+    "violations": 2,
+    "passes": 213,
+    "incomplete": 47,
+    "violationRules": 2,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html class=\"forcelight\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img",
+            "snippet": "<img src=\"/assets/surma.1bdb48ee.jpg\" class=\"avatar\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b6e770d0a334",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10891",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31525109",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "b6e770d0a334",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10902",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31525098",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "b6e770d0a334",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13052",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31522948",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
