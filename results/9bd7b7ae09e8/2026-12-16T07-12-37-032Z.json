@@ -1,0 +1,271 @@
+{
+  "url": "https://darius.codes/",
+  "name": "darius.codes",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797405157032,
+  "date": "2026-12-16T07:12:37.032Z",
+  "runId": "2026-12-16T07-00-40-361Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 28903,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 84,
+    "max": 100,
+    "spread": 16,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://darius.codes/",
+    "finalUrl": "https://darius.codes/",
+    "redirect": null,
+    "statusCode": "error",
+    "scores": {
+      "performance": 84,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 45,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 946,
+      "lcp": 946,
+      "si": 946,
+      "tbt": 667,
+      "tti": 5222,
+      "cls": 0.003,
+      "ttfb": 469,
+      "maxPotentialFid": 387,
+      "serverResponseTime": 6,
+      "networkRtt": 4.7,
+      "networkServerLatency": 30
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 30.3,
+      "elementRenderDelay": 193.1
+    },
+    "weight": {
+      "total": 2255845,
+      "requests": 16,
+      "mainDocument": 5360,
+      "byType": {
+        "total": {
+          "bytes": 2250870,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 1763088,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 236818,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 224792,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 26172,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1832816,
+          "requests": 5
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 28537,
+      "mainThreadMs": 9,
+      "top": [
+        {
+          "entity": "cloudflare.com",
+          "bytes": 28537,
+          "mainThreadMs": 9,
+          "byType": {
+            "script": 28537
+          },
+          "typedBytes": 28537
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1395.6,
+      "byGroup": {
+        "scriptEvaluation": 1084.6,
+        "other": 167.3,
+        "scriptParseCompile": 70.3,
+        "garbageCollection": 43,
+        "styleLayout": 18.1,
+        "parseHTML": 6.8,
+        "paintCompositeRender": 5.5
+      },
+      "bootupMs": 1120.6,
+      "longTasks": 5,
+      "longestTaskMs": 387
+    },
+    "dom": {
+      "elements": 36,
+      "depth": 8,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 47541,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "meta-refresh",
+          "title": "The document uses `<meta http-equiv=\"refresh\">`",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 3,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "weight": 4.043478260869565,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has unsuccessful HTTP status code",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 2,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 769.1,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 25
+    },
+    "environment": {
+      "lighthouseVersion": "13.8.0",
+      "benchmarkIndex": 3047,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-16T07:12:44.576Z",
+      "runtimeMs": 5126.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6abe213fa626ce3-SJC",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.1",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "086ae4d0e3ff",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "7bdeca20f15d",
+        "nonce": "5c716fcd82b1",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
