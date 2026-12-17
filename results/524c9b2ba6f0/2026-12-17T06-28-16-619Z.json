@@ -1,0 +1,438 @@
+{
+  "url": "https://eu-testbook.com/",
+  "name": "eu-testbook.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797488896619,
+  "date": "2026-12-17T06:28:16.619Z",
+  "runId": "2026-12-17T06-10-51-528Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24694,
+  "error": null,
+  "variance": {
+    "min": 70,
+    "max": 92,
+    "spread": 22,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://eu-testbook.com/",
+    "finalUrl": "https://eu-testbook.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 70,
+      "accessibility": 89,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 1
+    },
+    "timings": {
+      "fcp": 2051,
+      "lcp": 2639,
+      "si": 2051,
+      "tbt": 0,
+      "tti": 2639,
+      "cls": 0.96,
+      "ttfb": 662,
+      "maxPotentialFid": 23,
+      "serverResponseTime": 51,
+      "networkRtt": 0.4,
+      "networkServerLatency": 61.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 53.4,
+      "elementRenderDelay": 208.4
+    },
+    "weight": {
+      "total": 647261,
+      "requests": 40,
+      "mainDocument": 3969,
+      "byType": {
+        "total": {
+          "bytes": 647261,
+          "requests": 40
+        },
+        "image": {
+          "bytes": 533655,
+          "requests": 18
+        },
+        "script": {
+          "bytes": 57836,
+          "requests": 10
+        },
+        "font": {
+          "bytes": 39283,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 11191,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 3969,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1327,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 101723,
+          "requests": 14
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 5,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 101723,
+      "mainThreadMs": 20.7,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 42835,
+          "mainThreadMs": 17.3,
+          "byType": {
+            "script": 41646,
+            "stylesheet": 1189
+          },
+          "typedBytes": 42835
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 40369,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 1086,
+            "font": 39283
+          },
+          "typedBytes": 40369
+        },
+        {
+          "entity": "parsleyjs.org",
+          "bytes": 12537,
+          "mainThreadMs": 2.4,
+          "byType": {
+            "script": 12537
+          },
+          "typedBytes": 12537
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 5982,
+          "mainThreadMs": 0.6,
+          "byType": {
+            "script": 1455,
+            "stylesheet": 4527
+          },
+          "typedBytes": 5982
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 609.1,
+      "byGroup": {
+        "other": 365.8,
+        "styleLayout": 98.1,
+        "scriptEvaluation": 78.8,
+        "paintCompositeRender": 28.5,
+        "parseHTML": 20.5,
+        "scriptParseCompile": 17.3
+      },
+      "bootupMs": 76.3,
+      "longTasks": 2,
+      "longestTaskMs": 76
+    },
+    "dom": {
+      "elements": 195,
+      "depth": 13,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10097,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 3814,
+      "renderBlockingCount": 15,
+      "poorlyCachedBytes": 11492.25,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 21,
+      "failingNodes": 12,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 4
+    },
+    "environment": {
+      "lighthouseVersion": "13.8.0",
+      "benchmarkIndex": 2452.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T06:28:33.298Z",
+      "runtimeMs": 6795.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MA1B0H2HGS88MS9Y78Y9BTHS"
+    },
+    "violations": 19,
+    "passes": 285,
+    "incomplete": 5,
+    "violationRules": 6,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text_link_release > span",
+            "snippet": "<span>Order Now</span>"
+          },
+          {
+            "selector": ".candidate:nth-child(1) > .candidate__text",
+            "snippet": "<p class=\"candidate__text\"> Learn everything you need to know about EPSO exams. </p>"
+          },
+          {
+            "selector": ".candidate:nth-child(2) > .candidate__text",
+            "snippet": "<p class=\"candidate__text\"> Practice realistic tests and find detailed explanations. </p>"
+          },
+          {
+            "selector": ".candidate:nth-child(3) > .candidate__text",
+            "snippet": "<p class=\"candidate__text\"> Beat the competition thanks to detailed methodology chapters. </p>"
+          },
+          {
+            "selector": ".col-md-4.col-xs-12:nth-child(1) > p:nth-child(1)",
+            "snippet": "<p> “Thanks to the advice and hints in the test book I am now on the EPSO reserve list and already got a job offer. Many thanks for this super useful book, it helped me so much.” </p>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#tns1-item0",
+            "snippet": "<div class=\"entity entity--book entity--book--carousel-main view-mode view-mode--carousel-main tns-item tns-fadeIn tns-slide-active\" id=\"tns1-item0\" style=\"left: 0%;\">"
+          },
+          {
+            "selector": ".book-slider__thumb",
+            "snippet": "<div class=\"book-slider__thumb col-xs-12 col-md-2\" aria-label=\"Carousel Pagination\">"
+          },
+          {
+            "selector": ".section--candidates",
+            "snippet": "<div class=\"section section--candidates align-center--md\">"
+          },
+          {
+            "selector": ".section--testi",
+            "snippet": "<div class=\"section section--testi align-center\">"
+          },
+          {
+            "selector": ".section--eut",
+            "snippet": "<div class=\"section section--eut align-right--md\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#tns1-item1",
+            "snippet": "<div class=\"entity entity--book entity--book--carousel-main view-mode view-mode--carousel-main tns-item tns-normal\" id=\"tns1-item1\" aria-hidden=\"true\" tabindex=\"-1\">"
+          },
+          {
+            "selector": "#tns1-item2",
+            "snippet": "<div class=\"entity entity--book entity--book--carousel-main view-mode view-mode--carousel-main tns-item tns-normal\" id=\"tns1-item2\" aria-hidden=\"true\" tabindex=\"-1\">"
+          },
+          {
+            "selector": "#tns1-item3",
+            "snippet": "<div class=\"entity entity--book entity--book--carousel-main view-mode view-mode--carousel-main tns-item tns-normal\" id=\"tns1-item3\" aria-hidden=\"true\" tabindex=\"-1\">"
+          },
+          {
+            "selector": ".tns-normal.entity--book--carousel-main[aria-hidden=\"true\"]:nth-child(5)",
+            "snippet": "<div class=\"entity entity--book entity--book--carousel-main view-mode view-mode--carousel-main tns-item tns-normal\" aria-hidden=\"true\" tabindex=\"-1\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".menu--main",
+            "snippet": "<nav class=\"menu menu--main\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "11b084dd8aee",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"021ef7943ae276a290efc954e274a92d-ssl\""
+        }
+      },
+      {
+        "hash": "11b084dd8aee",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535993",
+          "etag": "W/\"021ef7943ae276a290efc954e274a92d-ssl\""
+        }
+      },
+      {
+        "hash": "11b084dd8aee",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535986",
+          "etag": "W/\"021ef7943ae276a290efc954e274a92d-ssl\""
+        }
+      },
+      {
+        "hash": "11b084dd8aee",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535980",
+          "etag": "W/\"021ef7943ae276a290efc954e274a92d-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
