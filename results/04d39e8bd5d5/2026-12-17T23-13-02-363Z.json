@@ -1,0 +1,332 @@
+{
+  "url": "https://openai.com/",
+  "name": "OpenAI",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1797549182363,
+  "date": "2026-12-17T23:13:02.363Z",
+  "runId": "2026-12-17T22-52-35-318Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 272168,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://openai.com/",
+    "finalUrl": "https://openai.com/",
+    "redirect": null,
+    "statusCode": "error",
+    "scores": {
+      "performance": null,
+      "accessibility": 85,
+      "best-practices": 92,
+      "seo": 82,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 967,
+      "lcp": null,
+      "si": 1357,
+      "tbt": null,
+      "tti": null,
+      "cls": 0,
+      "ttfb": 460,
+      "maxPotentialFid": 412,
+      "serverResponseTime": 11,
+      "networkRtt": 5.6,
+      "networkServerLatency": 13.8
+    },
+    "lcpBreakdown": null,
+    "weight": {
+      "total": 1970113,
+      "requests": 16,
+      "mainDocument": 6813,
+      "byType": {
+        "total": {
+          "bytes": 1966098,
+          "requests": 10
+        },
+        "other": {
+          "bytes": 1329560,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 319030,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 317508,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1536379,
+          "requests": 5
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 29670,
+      "mainThreadMs": 15.1,
+      "top": [
+        {
+          "entity": "cloudflare.com",
+          "bytes": 29670,
+          "mainThreadMs": 15.1,
+          "byType": {
+            "script": 29670
+          },
+          "typedBytes": 29670
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1735.6,
+      "byGroup": {
+        "scriptEvaluation": 1389.3,
+        "other": 194.1,
+        "scriptParseCompile": 72.2,
+        "garbageCollection": 44.4,
+        "styleLayout": 21.5,
+        "parseHTML": 8.5,
+        "paintCompositeRender": 5.6
+      },
+      "bootupMs": 1453.2,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 29,
+      "depth": 10,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 11,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "meta-refresh",
+          "title": "The document uses `<meta http-equiv=\"refresh\">`",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 16,
+      "failing": [
+        {
+          "id": "doctype",
+          "title": "Page lacks the HTML doctype, thus triggering quirks-mode",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has unsuccessful HTTP status code",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": null,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 28
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 2476,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T23:14:17.476Z",
+      "runtimeMs": 12325.8
+    }
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-18",
+      "last": "2026-12-15"
+    },
+    "metrics": {
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 97.5,
+          "needsImprovement": 1.5,
+          "poor": 1
+        }
+      },
+      "ttfb": {
+        "p75": 887,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 70.8,
+          "needsImprovement": 19.6,
+          "poor": 9.6
+        }
+      },
+      "fcp": {
+        "p75": 2557,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 57.8,
+          "needsImprovement": 23.2,
+          "poor": 19
+        }
+      },
+      "inp": {
+        "p75": 390,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 56.7,
+          "needsImprovement": 23.2,
+          "poor": 20
+        }
+      },
+      "lcp": {
+        "p75": 2712,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 71.4,
+          "needsImprovement": 16.5,
+          "poor": 12
+        }
+      },
+      "rtt": {
+        "p75": 299,
+        "rating": null,
+        "distribution": {
+          "good": 18.9,
+          "needsImprovement": 53.5,
+          "poor": 27.5
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6b9a1643afc3d5e-SCL",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.1",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f64e3c12bf4a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "775",
+          "cf-cache-status": "DYNAMIC",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "274a1b7ae789",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
