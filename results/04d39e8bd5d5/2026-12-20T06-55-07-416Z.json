@@ -1,0 +1,346 @@
+{
+  "url": "https://openai.com/",
+  "name": "OpenAI",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1797749707416,
+  "date": "2026-12-20T06:55:07.416Z",
+  "runId": "2026-12-20T06-32-03-049Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 134322,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://openai.com/",
+    "finalUrl": "https://openai.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 41,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 5308,
+      "lcp": 5308,
+      "si": 9712,
+      "tbt": 981,
+      "tti": 22943,
+      "cls": 0,
+      "ttfb": 669,
+      "maxPotentialFid": 380,
+      "serverResponseTime": 214,
+      "networkRtt": 13.9,
+      "networkServerLatency": 69.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 313.7,
+      "elementRenderDelay": 327.2
+    },
+    "weight": {
+      "total": 8921696,
+      "requests": 269,
+      "mainDocument": 60459,
+      "byType": {
+        "total": {
+          "bytes": 8921696,
+          "requests": 269
+        },
+        "media": {
+          "bytes": 4778051,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 2762265,
+          "requests": 104
+        },
+        "other": {
+          "bytes": 697280,
+          "requests": 80
+        },
+        "stylesheet": {
+          "bytes": 280745,
+          "requests": 68
+        },
+        "image": {
+          "bytes": 175612,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 167284,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 60459,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 601864,
+          "requests": 45
+        }
+      },
+      "scripts": 104,
+      "stylesheets": 68,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 601864,
+      "mainThreadMs": 6.1,
+      "top": [
+        {
+          "entity": "chatgpt.com",
+          "bytes": 415539,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 415539
+          },
+          "typedBytes": 415539
+        },
+        {
+          "entity": "ctfassets.net",
+          "bytes": 175612,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 175612
+          },
+          "typedBytes": 175612
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 6.1,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        },
+        {
+          "entity": "statsigapi.net",
+          "bytes": 204,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 204
+          },
+          "typedBytes": 204
+        },
+        {
+          "entity": "cloudflareinsights.com",
+          "bytes": 35,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 35
+          },
+          "typedBytes": 35
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7760.8,
+      "byGroup": {
+        "scriptEvaluation": 3460.8,
+        "other": 2445.3,
+        "styleLayout": 882,
+        "scriptParseCompile": 432.2,
+        "garbageCollection": 242.8,
+        "paintCompositeRender": 175,
+        "parseHTML": 122.6
+      },
+      "bootupMs": 3255.8,
+      "longTasks": 19,
+      "longestTaskMs": 380
+    },
+    "dom": {
+      "elements": 930,
+      "depth": 19,
+      "maxChildren": 69
+    },
+    "waste": {
+      "unusedJsBytes": 1379985,
+      "unusedCssBytes": 58680,
+      "legacyJsBytes": 39831,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 43345,
+      "unminifiedCssBytes": 3589,
+      "renderBlockingMs": 1509,
+      "renderBlockingCount": 67,
+      "poorlyCachedBytes": 4189.6,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 16
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 819.5,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 96
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 3369,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T06:55:08.592Z",
+      "runtimeMs": 66277
+    }
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-21",
+      "last": "2026-12-18"
+    },
+    "metrics": {
+      "rtt": {
+        "p75": 297,
+        "rating": null,
+        "distribution": {
+          "good": 18.8,
+          "needsImprovement": 53.7,
+          "poor": 27.5
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 97.5,
+          "needsImprovement": 1.5,
+          "poor": 1
+        }
+      },
+      "ttfb": {
+        "p75": 896,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 70.3,
+          "needsImprovement": 20,
+          "poor": 9.8
+        }
+      },
+      "fcp": {
+        "p75": 2580,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 57.3,
+          "needsImprovement": 23.6,
+          "poor": 19.1
+        }
+      },
+      "inp": {
+        "p75": 418,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 55.1,
+          "needsImprovement": 23.7,
+          "poor": 21.3
+        }
+      },
+      "lcp": {
+        "p75": 2769,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 70.4,
+          "needsImprovement": 17.1,
+          "poor": 12.5
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6ccc0870d7c0497-PDX",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.1",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e9b4656f0e9c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "20686",
+          "cf-cache-status": "DYNAMIC",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
