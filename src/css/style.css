@@ -31,6 +31,8 @@
 	--good-bg: light-dark(#e6f5ec, #143a28);
 	--average: light-dark(#9a6200, #ffa400);
 	--average-bg: light-dark(#fdf3e0, #3d2f14);
+	/* Amber text on an amber tint, where --average misses 4.5:1. */
+	--average-text: light-dark(#7d4f00, #ffb940);
 	--poor: light-dark(#c02026, #ff4e42);
 	--poor-bg: light-dark(#fdeaea, #3d1f1d);
 	/* --poor is a ring stroke first, where contrast rules do not apply. As text
@@ -2432,7 +2434,7 @@ fieldset[disabled] select {
 	white-space: nowrap;
 }
 .health-good { color: var(--good); background: color-mix(in srgb, var(--good) 16%, transparent); }
-.health-average { color: var(--average); background: color-mix(in srgb, var(--average) 16%, transparent); }
+.health-average { color: var(--average-text); background: color-mix(in srgb, var(--average) 16%, transparent); }
 .health-poor { color: var(--poor); background: color-mix(in srgb, var(--poor) 16%, transparent); }
 
 .age-pill {
@@ -2447,7 +2449,7 @@ fieldset[disabled] select {
 	white-space: nowrap;
 	vertical-align: baseline;
 }
-.age-pill.stale { color: var(--average); background: color-mix(in srgb, var(--average) 16%, transparent); }
+.age-pill.stale { color: var(--average-text); background: color-mix(in srgb, var(--average) 16%, transparent); }
 
 /*
  * How often the site is measured, beside how old the data is.
@@ -3323,7 +3325,7 @@ a.cat-chip:hover, a.cat-chip:focus-visible { color: var(--text); border-color: v
 	white-space: nowrap;
 }
 .updated-tag.stale-age {
-	color: var(--average);
+	color: var(--average-text);
 	background: color-mix(in srgb, var(--average) 18%, transparent);
 }
 /* Same again — 2.02:1 over the failing row's tint. */
