@@ -1,0 +1,447 @@
+{
+  "url": "https://www.sony.com/",
+  "name": "Sony",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1797891793585,
+  "date": "2026-12-21T22:23:13.585Z",
+  "runId": "2026-12-21T22-23-12-460Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 106548,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 25,
+    "max": 25,
+    "spread": 0,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.sony.com/",
+    "finalUrl": "https://www.sony.com/en/",
+    "redirect": {
+      "from": "https://www.sony.com/",
+      "to": "https://www.sony.com/en",
+      "chain": [
+        {
+          "url": "https://www.sony.com/",
+          "status": 302
+        },
+        {
+          "url": "https://www.sony.com/en/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 25,
+      "accessibility": 97,
+      "best-practices": 96,
+      "seo": 82,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 10049,
+      "lcp": 13424,
+      "si": 12013,
+      "tbt": 5075,
+      "tti": 24165,
+      "cls": 0.012,
+      "ttfb": 659,
+      "maxPotentialFid": 1386,
+      "serverResponseTime": 43,
+      "networkRtt": 1.1,
+      "networkServerLatency": 345.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 68.6,
+      "resourceLoadDelay": 1865.3,
+      "resourceLoadDuration": 27.6,
+      "elementRenderDelay": 45.1
+    },
+    "weight": {
+      "total": 3567779,
+      "requests": 100,
+      "mainDocument": 23980,
+      "byType": {
+        "total": {
+          "bytes": 3566278,
+          "requests": 96
+        },
+        "script": {
+          "bytes": 2165998,
+          "requests": 36
+        },
+        "image": {
+          "bytes": 917235,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 238753,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 171138,
+          "requests": 20
+        },
+        "stylesheet": {
+          "bytes": 49174,
+          "requests": 14
+        },
+        "document": {
+          "bytes": 23980,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2559487,
+          "requests": 47
+        }
+      },
+      "scripts": 38,
+      "stylesheets": 14,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 2559075,
+      "mainThreadMs": 2023.7,
+      "top": [
+        {
+          "entity": "Optanon",
+          "bytes": 1922546,
+          "mainThreadMs": 1427.3,
+          "byType": {
+            "script": 1251242,
+            "other": 49620,
+            "image": 621684
+          },
+          "typedBytes": 1922546
+        },
+        {
+          "entity": "Monotype",
+          "bytes": 285176,
+          "mainThreadMs": 464.5,
+          "byType": {
+            "script": 46364,
+            "stylesheet": 59,
+            "font": 238753
+          },
+          "typedBytes": 285176
+        },
+        {
+          "entity": "marsflag.com",
+          "bytes": 152823,
+          "mainThreadMs": 35,
+          "byType": {
+            "script": 128703,
+            "stylesheet": 23468,
+            "other": 652
+          },
+          "typedBytes": 152823
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 150390,
+          "mainThreadMs": 96.7,
+          "byType": {
+            "script": 150390
+          },
+          "typedBytes": 150390
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 43954,
+          "mainThreadMs": 0,
+          "byType": {
+            "script": 43954
+          },
+          "typedBytes": 43954
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 13968.4,
+      "byGroup": {
+        "scriptEvaluation": 10622.3,
+        "scriptParseCompile": 1126,
+        "other": 1008.5,
+        "styleLayout": 575.4,
+        "paintCompositeRender": 313.3,
+        "garbageCollection": 241.3,
+        "parseHTML": 81.5
+      },
+      "bootupMs": 11660.5,
+      "longTasks": 20,
+      "longestTaskMs": 1386
+    },
+    "dom": {
+      "elements": 1141,
+      "depth": 15,
+      "maxChildren": 18
+    },
+    "waste": {
+      "unusedJsBytes": 610086,
+      "unusedCssBytes": 49597,
+      "legacyJsBytes": 8918,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 14047,
+      "renderBlockingCount": 21,
+      "poorlyCachedBytes": 1572626.0150000001,
+      "poorlyCachedCount": 55
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 33,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 808.6,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 112
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 2411.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T22:23:44.081Z",
+      "runtimeMs": 13794.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1706.2,
+    "resourceLoadDelay": 18422.8,
+    "resourceLoadDuration": 1692.1,
+    "elementRenderDelay": 325.4
+  },
+  "field": {
+    "source": "crux",
+    "scope": "landing",
+    "url": "https://www.sony.com/en/",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-22",
+      "last": "2026-12-19"
+    },
+    "metrics": {
+      "rtt": {
+        "p75": 140,
+        "rating": null,
+        "distribution": {
+          "good": 38.5,
+          "needsImprovement": 55.4,
+          "poor": 6.1
+        }
+      },
+      "cls": {
+        "p75": 0.07,
+        "rating": "good",
+        "distribution": {
+          "good": 80.2,
+          "needsImprovement": 12.5,
+          "poor": 7.4
+        }
+      },
+      "ttfb": {
+        "p75": 929,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 69.3,
+          "needsImprovement": 24.7,
+          "poor": 6
+        }
+      },
+      "fcp": {
+        "p75": 3071,
+        "rating": "poor",
+        "distribution": {
+          "good": 36.7,
+          "needsImprovement": 36.9,
+          "poor": 26.4
+        }
+      },
+      "inp": {
+        "p75": 272,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 69,
+          "needsImprovement": 16.1,
+          "poor": 14.9
+        }
+      },
+      "lcp": {
+        "p75": 4290,
+        "rating": "poor",
+        "distribution": {
+          "good": 36.7,
+          "needsImprovement": 34.3,
+          "poor": 29.1
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.42"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 2,
+    "passes": 1016,
+    "incomplete": 11,
+    "violationRules": 2,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".headline-news-more",
+            "snippet": "<a href=\"#news\" aria-label=\"news\" data-ss=\"\" class=\"headline-news-more b\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#tmpl-header_nav",
+            "snippet": "<nav id=\"tmpl-header_nav\" class=\"tmpl-header_nav tmpl-headerNav\" aria-label=\"Global header navigation\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "cf3ed9d8f046",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "7c7827f170aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "7c7827f170aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
