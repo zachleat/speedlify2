@@ -1,0 +1,508 @@
+{
+  "url": "https://nordcraft.com/",
+  "name": "Nordcraft",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1798018246478,
+  "date": "2026-12-23T09:30:46.478Z",
+  "runId": "2026-12-23T09-23-34-976Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 127247,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 49,
+    "max": 51,
+    "spread": 2,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://nordcraft.com/",
+    "finalUrl": "https://nordcraft.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 49,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2606,
+      "lcp": 9804,
+      "si": 7283,
+      "tbt": 619,
+      "tti": 10843,
+      "cls": 0,
+      "ttfb": 622,
+      "maxPotentialFid": 447,
+      "serverResponseTime": 565,
+      "networkRtt": 0.1,
+      "networkServerLatency": 228.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 566.6,
+      "elementRenderDelay": 1079.6
+    },
+    "weight": {
+      "total": 12696652,
+      "requests": 108,
+      "mainDocument": 278923,
+      "byType": {
+        "total": {
+          "bytes": 12696653,
+          "requests": 102
+        },
+        "other": {
+          "bytes": 11228827,
+          "requests": 56
+        },
+        "image": {
+          "bytes": 633760,
+          "requests": 30
+        },
+        "script": {
+          "bytes": 324042,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 278923,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 159636,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 71465,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 201272,
+          "requests": 2
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 4,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 201272,
+      "mainThreadMs": 57.5,
+      "top": [
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 155207,
+          "mainThreadMs": 57.5,
+          "byType": {
+            "script": 155207
+          },
+          "typedBytes": 155207
+        },
+        {
+          "entity": "Cloudinary",
+          "bytes": 46065,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 46065
+          },
+          "typedBytes": 46065
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7868.3,
+      "byGroup": {
+        "other": 3770.4,
+        "styleLayout": 1643.2,
+        "scriptEvaluation": 1544.3,
+        "paintCompositeRender": 659.1,
+        "garbageCollection": 117.1,
+        "parseHTML": 107.7,
+        "scriptParseCompile": 26.4
+      },
+      "bootupMs": 1567.7,
+      "longTasks": 11,
+      "longestTaskMs": 447
+    },
+    "dom": {
+      "elements": 8009,
+      "depth": 24,
+      "maxChildren": 112
+    },
+    "waste": {
+      "unusedJsBytes": 94677,
+      "unusedCssBytes": 75134,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 450,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 271116.8,
+      "poorlyCachedCount": 32
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 7
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 51
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 4006.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-23T09:31:07.802Z",
+      "runtimeMs": 19278.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1158.6,
+    "elementRenderDelay": 5017.3
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-24",
+      "last": "2026-12-21"
+    },
+    "metrics": {
+      "fcp": {
+        "p75": 2368,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 52.1,
+          "needsImprovement": 35.6,
+          "poor": 12.3
+        }
+      },
+      "lcp": {
+        "p75": 2665,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 67.7,
+          "needsImprovement": 20.1,
+          "poor": 12.2
+        }
+      },
+      "rtt": {
+        "p75": 128,
+        "rating": null,
+        "distribution": {
+          "good": 48.7,
+          "needsImprovement": 45.1,
+          "poor": 6.2
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 97.1,
+          "needsImprovement": 2.2,
+          "poor": 0.7
+        }
+      },
+      "ttfb": {
+        "p75": 1567,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 22.7,
+          "needsImprovement": 58.2,
+          "poor": 19.1
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 2,
+    "origin": {
+      "source": "crux",
+      "scope": "origin",
+      "formFactor": "PHONE",
+      "collectionPeriod": {
+        "first": "2026-11-24",
+        "last": "2026-12-21"
+      },
+      "metrics": {
+        "cls": {
+          "p75": 0,
+          "rating": "good",
+          "distribution": {
+            "good": 97.1,
+            "needsImprovement": 2.1,
+            "poor": 0.7
+          }
+        },
+        "ttfb": {
+          "p75": 1448,
+          "rating": "needs-improvement",
+          "distribution": {
+            "good": 41,
+            "needsImprovement": 43.5,
+            "poor": 15.6
+          }
+        },
+        "fcp": {
+          "p75": 2006,
+          "rating": "needs-improvement",
+          "distribution": {
+            "good": 67.3,
+            "needsImprovement": 23.2,
+            "poor": 9.4
+          }
+        },
+        "inp": {
+          "p75": 186,
+          "rating": "good",
+          "distribution": {
+            "good": 76,
+            "needsImprovement": 13,
+            "poor": 11
+          }
+        },
+        "lcp": {
+          "p75": 2319,
+          "rating": "good",
+          "distribution": {
+            "good": 79,
+            "needsImprovement": 13.1,
+            "poor": 7.9
+          }
+        },
+        "rtt": {
+          "p75": 157,
+          "rating": null,
+          "distribution": {
+            "good": 45.4,
+            "needsImprovement": 44.6,
+            "poor": 10
+          }
+        }
+      },
+      "cwvPass": true,
+      "cwvAssessed": 3
+    },
+    "originCovers": [
+      "inp"
+    ]
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6e65c684dd04c91-MSP",
+      "server": "cloudflare",
+      "x-powered-by": "Nordcraft"
+    },
+    "violations": 13,
+    "passes": 4643,
+    "incomplete": 196,
+    "violationRules": 6,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".exPCoa",
+            "snippet": "<a href=\"/mcp\" aria-label=\"Connect your AI tool to Nordcraft\" data-id=\"0.2.0.5.1\" data-node-id=\"root\" class=\"exPCoa nc-apple:ujOUe64FfSmQ9N11xkR3n RrFsv\">"
+          },
+          {
+            "selector": ".eUQUJx",
+            "snippet": "<button type=\"button\" aria-label=\"Editorial theme preview\" data-id=\"0.2.5.1.2.2.0.0.0\" data-node-id=\"root\" class=\"cpWlYF nc-apple-theme-wall:themePreview eUQUJx\">"
+          },
+          {
+            "selector": ".eAsUxx",
+            "snippet": "<button type=\"button\" aria-label=\"Nordcraft theme preview\" aria-pressed=\"true\" data-id=\"0.2.5.1.2.2.0.0.0(1)\" data-node-id=\"root\" class=\"cpWlYF selected nc-apple-theme-wall:themePreview eAsUxx\">"
+          },
+          {
+            "selector": ".dcnrDS",
+            "snippet": "<button type=\"button\" aria-label=\"Studio theme preview\" data-id=\"0.2.5.1.2.2.0.0.0(2)\" data-node-id=\"root\" class=\"cpWlYF nc-apple-theme-wall:themePreview dcnrDS\">"
+          },
+          {
+            "selector": ".LqJVJ",
+            "snippet": "<button type=\"button\" aria-label=\"Botanical theme preview\" data-id=\"0.2.5.1.2.2.0.0.0(3)\" data-node-id=\"root\" class=\"cpWlYF nc-apple-theme-wall:themePreview LqJVJ\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".dYirtx",
+            "snippet": "<div data-id=\"0.2.9.2.1.2\" data-node-id=\"BHVNO8SQw1dHy60MVvQNW\" class=\"dYirtx\">"
+          },
+          {
+            "selector": ".dMenZZ",
+            "snippet": "<div data-id=\"0.2.9.2.1.4.1\" data-node-id=\"k_CIeHo5qNia-v1lQpIk8\" class=\"dMenZZ\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "span[data-id=\"0.2.0.5.1.0.0(2).1\"]",
+            "snippet": "<span data-node-type=\"text\" data-node-id=\"toolLabel\" data-id=\"0.2.0.5.1.0.0(2).1\">Connect to Copilot</span>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Main landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#timeline-apFMl3-xnSLWQB_5WTCmX",
+            "snippet": "<main id=\"timeline-apFMl3-xnSLWQB_5WTCmX\" data-id=\"0.2.7.0[default].1.10.1.1.0\" data-node-id=\"root\" class=\"czjetq website-css-animation-ball:q5SfgtQAHRDUY7Ogz8mBs cqeCJx\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "main[data-id=\"0.2\"]",
+            "snippet": "<main data-id=\"0.2\" data-node-id=\"mainContent\" class=\"bCOrlZ\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "main[data-id=\"0.2\"]",
+            "snippet": "<main data-id=\"0.2\" data-node-id=\"mainContent\" class=\"bCOrlZ\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "79fe19839534",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "e67c6c6b2949",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "5929d848b431",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "c03d071cd519",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
