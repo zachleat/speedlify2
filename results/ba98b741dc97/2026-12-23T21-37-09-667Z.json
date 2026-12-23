@@ -1,0 +1,455 @@
+{
+  "url": "https://www.meta.com/",
+  "name": "Meta",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798061829667,
+  "date": "2026-12-23T21:37:09.667Z",
+  "runId": "2026-12-23T21-22-30-520Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 171659,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 37,
+    "max": 37,
+    "spread": 0,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.meta.com/",
+    "finalUrl": "https://www.meta.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 37,
+      "accessibility": 99,
+      "best-practices": 50,
+      "seo": 92,
+      "agentic-browsing": 89
+    },
+    "timings": {
+      "fcp": 4487,
+      "lcp": 4938,
+      "si": 8697,
+      "tbt": 1121,
+      "tti": 22054,
+      "cls": 0.141,
+      "ttfb": 573,
+      "maxPotentialFid": 590,
+      "serverResponseTime": 170,
+      "networkRtt": 0.3,
+      "networkServerLatency": 122.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 171.4,
+      "resourceLoadDelay": 14.9,
+      "resourceLoadDuration": 70.6,
+      "elementRenderDelay": 337.2
+    },
+    "weight": {
+      "total": 7376342,
+      "requests": 158,
+      "mainDocument": 129410,
+      "byType": {
+        "total": {
+          "bytes": 7376342,
+          "requests": 150
+        },
+        "script": {
+          "bytes": 2887282,
+          "requests": 72
+        },
+        "media": {
+          "bytes": 2537281,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 1136840,
+          "requests": 24
+        },
+        "stylesheet": {
+          "bytes": 447464,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 160906,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 147737,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 58832,
+          "requests": 40
+        },
+        "third-party": {
+          "bytes": 7183424,
+          "requests": 116
+        }
+      },
+      "scripts": 80,
+      "stylesheets": 5,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 6673271,
+      "mainThreadMs": 1240.5,
+      "top": [
+        {
+          "entity": "Facebook",
+          "bytes": 6673181,
+          "mainThreadMs": 1240.5,
+          "byType": {
+            "script": 2404950,
+            "stylesheet": 443645,
+            "media": 2537281,
+            "image": 1136777,
+            "font": 147737,
+            "other": 2791
+          },
+          "typedBytes": 6673181
+        },
+        {
+          "entity": "conversionsapigateway.com",
+          "bytes": 90,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 90
+          },
+          "typedBytes": 90
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7698.4,
+      "byGroup": {
+        "scriptEvaluation": 4859.2,
+        "other": 1689.1,
+        "scriptParseCompile": 446.5,
+        "styleLayout": 335.3,
+        "garbageCollection": 182,
+        "parseHTML": 124.8,
+        "paintCompositeRender": 61.6
+      },
+      "bootupMs": 4873.6,
+      "longTasks": 19,
+      "longestTaskMs": 598
+    },
+    "dom": {
+      "elements": 1526,
+      "depth": 31,
+      "maxChildren": 107
+    },
+    "waste": {
+      "unusedJsBytes": 1213997,
+      "unusedCssBytes": 423881,
+      "legacyJsBytes": 35011,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 3014,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 3668427.5873836125,
+      "poorlyCachedCount": 25
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 33,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 4
+        },
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 9
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 5,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 77
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 3504,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-23T21:38:08.796Z",
+      "runtimeMs": 32767.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 657.6,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 3277.3,
+    "elementRenderDelay": 1712.9
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-24",
+      "last": "2026-12-21"
+    },
+    "metrics": {
+      "cls": {
+        "p75": 0.2,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 33.1,
+          "needsImprovement": 48.9,
+          "poor": 18
+        }
+      },
+      "ttfb": {
+        "p75": 1424,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 47.5,
+          "needsImprovement": 35.4,
+          "poor": 17.1
+        }
+      },
+      "fcp": {
+        "p75": 3161,
+        "rating": "poor",
+        "distribution": {
+          "good": 43.4,
+          "needsImprovement": 29.3,
+          "poor": 27.4
+        }
+      },
+      "inp": {
+        "p75": 539,
+        "rating": "poor",
+        "distribution": {
+          "good": 45.5,
+          "needsImprovement": 27.9,
+          "poor": 26.6
+        }
+      },
+      "lcp": {
+        "p75": 3267,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 61.2,
+          "needsImprovement": 21.7,
+          "poor": 17.1
+        }
+      },
+      "rtt": {
+        "p75": 178,
+        "rating": null,
+        "distribution": {
+          "good": 34.4,
+          "needsImprovement": 52.5,
+          "poor": 13.1
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 7,
+    "passes": 2084,
+    "incomplete": 108,
+    "violationRules": 5,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 2,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".x1ffbijf.xpucvpp.x1yhw3ld > .x1uhb9sk[aria-label=\"learn more about Muse Charm\"][href$=\"muse-charm/\"] > .mma-wd767px_bdr-rds_16px.mmi-wd768pxandma-wd1024px_bdr-rds_16px.mmi-wd1025px_bdr-rds_24px > .x19audg1.xo5wt6b.xxayxew > .ma-ht_54px.x18vy5xy.xlluq36 > picture > .x3ajldb.x19kjcj4[alt=\"Muse Charm\"]",
+            "snippet": "<img src=\"https://lookaside.fbsbx.com/elementpath/media/?media_id=2098949087660860&amp;version=1796311389&amp;transcode_extension=webp\" alt=\"Muse Charm\" class=\"x3ajldb x5yr21d x19kjcj4 x1s8dy9j\" deco…"
+          },
+          {
+            "selector": ".x1ffbijf.xpucvpp.x1yhw3ld > .x1uhb9sk.xawggmj[href$=\"vr-glasses/\"] > .mma-wd767px_bdr-rds_16px.mmi-wd768pxandma-wd1024px_bdr-rds_16px.mmi-wd1025px_bdr-rds_24px > .x19audg1.xo5wt6b.xxayxew > .mma-wd767px_ma-ht_54px.mmi-wd768pxandma-wd1024px_ma-ht_65px.mmi-wd1025px_ma-ht_65px > picture > .x3ajldb.x19kjcj4[alt=\"Meta VR Glasses\"]",
+            "snippet": "<img src=\"https://lookaside.fbsbx.com/elementpath/media/?media_id=1575564487707782&amp;version=1792526766&amp;transcode_extension=webp\" alt=\"Meta VR Glasses\" class=\"x3ajldb x5yr21d x19kjcj4 x1s8dy9j\"…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".xawggmj[aria-label=\"Shop our holiday offers\"][href$=\"shop-all/\"]",
+            "snippet": "<a data-logging-label=\"holiday_26_lms_final...\" aria-label=\"Shop our holiday off...\" class=\"x1i10hfl x1qjc9v5 xj...\" href=\"/ai-glasses/shop-all...\" role=\"link\" tabindex=\"0\" target=\"_self\">"
+          },
+          {
+            "selector": "a[href$=\"parent-info/\"]",
+            "snippet": "<a aria-label=\"Click to learn more ...\" class=\"x1i10hfl x1qjc9v5 xj...\" href=\"/quest/parent-info/\" role=\"link\" tabindex=\"0\" target=\"_self\" data-qm-allow=\"public-product\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".xnp2e5m.x1wcxulw.x1ffbijf > .x1uhb9sk[aria-label=\"shop AI glasses\"][href$=\"shop-all/\"] > .mma-wd767px_bdr-rds_16px.mmi-wd768pxandma-wd1024px_bdr-rds_16px.mmi-wd1025px_bdr-rds_24px > .x19audg1.xo5wt6b.xxayxew > .xivu535.xaekkt6.x1tvn097 > .xcbfeyv",
+            "snippet": "<h3 class=\"x1motxo8 x1dqydl7 xb3ah51 xm5vtmc xtktl0p x1ujsr0z x13mthhe x12m2fu2 x1k03ns3 x1r9fc21 x1tfywbn xt200rw xdgynxl xrm2kyc x1sf3app ximnbtg xcbfeyv x1dvl3sw xv4ga1b x7vsv7c xq9mrsl x1a2a7pz\" …"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport-large",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Users should be able to zoom and scale the text up to 500%",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=2,shrink-to-fit=no\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[aria-label=\"Why buy from Meta\"]",
+            "snippet": "<div aria-label=\"Why buy from Meta\" aria-live=\"polite\" class=\"x9f619 x78zum5 x14aock7 x10wlt62 x1n2onr6 xh8yej3 xhfbhpw x1rohswg xfk6m8\" role=\"region\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7ee11c0806e4",
+        "nonce": "9fde7bb66fc5",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "9aca8f9856e3",
+        "nonce": "b8ef8810298e",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "f21a81dd54f0",
+        "nonce": "c5ea9b85f3ab",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "28cfd51f5d72",
+        "nonce": "fd9e7daf0dce",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
