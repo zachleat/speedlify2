@@ -1,0 +1,631 @@
+{
+  "url": "https://www.ferrari.com/",
+  "name": "Ferrari",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798075544007,
+  "date": "2026-12-24T01:25:44.007Z",
+  "runId": "2026-12-24T01-23-00-183Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 136915,
+  "error": null,
+  "variance": {
+    "min": 27,
+    "max": 28,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.ferrari.com/",
+    "finalUrl": "https://www.ferrari.com/en-US",
+    "redirect": {
+      "from": "https://www.ferrari.com/",
+      "to": "https://www.ferrari.com/en-US",
+      "chain": [
+        {
+          "url": "https://www.ferrari.com/",
+          "status": 302
+        },
+        {
+          "url": "https://www.ferrari.com/en-US/",
+          "status": 302
+        },
+        {
+          "url": "https://www.ferrari.com/en-US",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302,
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 2
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 27,
+      "accessibility": 88,
+      "best-practices": 92,
+      "seo": 92,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 9378,
+      "lcp": 15739,
+      "si": 15303,
+      "tbt": 2337,
+      "tti": 38189,
+      "cls": 0,
+      "ttfb": 464,
+      "maxPotentialFid": 633,
+      "serverResponseTime": 18,
+      "networkRtt": 0.3,
+      "networkServerLatency": 301.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 321.2,
+      "elementRenderDelay": 695.5
+    },
+    "weight": {
+      "total": 105800249,
+      "requests": 282,
+      "mainDocument": 20096,
+      "byType": {
+        "total": {
+          "bytes": 105800261,
+          "requests": 266
+        },
+        "other": {
+          "bytes": 98931429,
+          "requests": 167
+        },
+        "script": {
+          "bytes": 5386368,
+          "requests": 50
+        },
+        "image": {
+          "bytes": 1299319,
+          "requests": 33
+        },
+        "font": {
+          "bytes": 145054,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 26908,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 11183,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 103531221,
+          "requests": 232
+        }
+      },
+      "scripts": 62,
+      "stylesheets": 6,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 11,
+      "bytes": 108370595,
+      "mainThreadMs": 1580.9,
+      "top": [
+        {
+          "entity": "Adobe Scene7",
+          "bytes": 105939498,
+          "mainThreadMs": 902.3,
+          "byType": {
+            "script": 297428,
+            "other": 104411790,
+            "stylesheet": 368,
+            "image": 1229912
+          },
+          "typedBytes": 105939498
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 1291599,
+          "mainThreadMs": 544.5,
+          "byType": {
+            "script": 1291599
+          },
+          "typedBytes": 1291599
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 882740,
+          "mainThreadMs": 33,
+          "byType": {
+            "script": 882740
+          },
+          "typedBytes": 882740
+        },
+        {
+          "entity": "acswapp.com",
+          "bytes": 131490,
+          "mainThreadMs": 28.1,
+          "byType": {
+            "script": 95355,
+            "font": 30343,
+            "other": 5365,
+            "image": 427
+          },
+          "typedBytes": 131490
+        },
+        {
+          "entity": "mypurecloud.de",
+          "bytes": 112923,
+          "mainThreadMs": 70,
+          "byType": {
+            "script": 108683,
+            "other": 4240
+          },
+          "typedBytes": 112923
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 17207.8,
+      "byGroup": {
+        "scriptEvaluation": 8946.9,
+        "other": 4195.3,
+        "styleLayout": 2184.1,
+        "paintCompositeRender": 879.4,
+        "scriptParseCompile": 646.7,
+        "garbageCollection": 230.8,
+        "parseHTML": 124.7
+      },
+      "bootupMs": 9498.7,
+      "longTasks": 20,
+      "longestTaskMs": 633
+    },
+    "dom": {
+      "elements": 4442,
+      "depth": 34,
+      "maxChildren": 57
+    },
+    "waste": {
+      "unusedJsBytes": 2398619,
+      "unusedCssBytes": 55877,
+      "legacyJsBytes": 18940,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2581,
+      "unminifiedCssBytes": 2736,
+      "renderBlockingMs": 151,
+      "renderBlockingCount": 8,
+      "poorlyCachedBytes": 1453001.888729167,
+      "poorlyCachedCount": 33
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 36,
+      "failingNodes": 13,
+      "failing": [
+        {
+          "id": "aria-valid-attr-value",
+          "title": "`[aria-*]` attributes do not have valid values",
+          "weight": 10,
+          "nodes": 9
+        },
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "svg-img-alt",
+          "title": "SVG elements with an `img` role do not have an accessible text alternative",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 914.2,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 3414,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T01:26:30.535Z",
+      "runtimeMs": 22523.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 2271.2,
+    "elementRenderDelay": 14095.1
+  },
+  "field": {
+    "source": "crux",
+    "scope": "landing",
+    "url": "https://www.ferrari.com/en-US",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    "metrics": {
+      "lcp": {
+        "p75": 4296,
+        "rating": "poor",
+        "distribution": {
+          "good": 47.3,
+          "needsImprovement": 24.4,
+          "poor": 28.4
+        }
+      },
+      "rtt": {
+        "p75": 105,
+        "rating": null,
+        "distribution": {
+          "good": 52.2,
+          "needsImprovement": 42.9,
+          "poor": 4.9
+        }
+      },
+      "cls": {
+        "p75": 0.14,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 53.8,
+          "needsImprovement": 39.5,
+          "poor": 6.7
+        }
+      },
+      "ttfb": {
+        "p75": 1044,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 57.2,
+          "needsImprovement": 36.4,
+          "poor": 6.4
+        }
+      },
+      "fcp": {
+        "p75": 2077,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 68.6,
+          "needsImprovement": 19,
+          "poor": 12.5
+        }
+      },
+      "inp": {
+        "p75": 211,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 72.2,
+          "needsImprovement": 21.5,
+          "poor": 6.3
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.2"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Ferrari",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Ferrari",
+      "via": "1.1 4c8322ac27bebc2a7e26f72c7b6ec2ee.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "t3Cu7kcs7BPowfndZRiZRapfP3NB1Df-cJxle6qN5x0jX_bdHCL98w==",
+      "x-powered-by": "Ferrari.com",
+      "x-served-by": "cache-dub4346-DUB"
+    },
+    "violations": 23,
+    "passes": 2473,
+    "incomplete": 43,
+    "violationRules": 9,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 8,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[alt=\"Facebook\"]",
+            "snippet": "<img src=\"https://cdn.ferrari.com/cms/network/media/img/resize/5ca483b65d32fb0b9e2ac5a3-facebook?\" alt=\"Facebook\" role=\"presentation\">"
+          },
+          {
+            "selector": "img[alt=\"Instagram\"]",
+            "snippet": "<img src=\"https://cdn.ferrari.com/cms/network/media/img/resize/5ca4860a5d32fb0b9e2ac5a8-instagram?\" alt=\"Instagram\" role=\"presentation\">"
+          },
+          {
+            "selector": "img[alt=\"Linkedin\"]",
+            "snippet": "<img src=\"https://cdn.ferrari.com/cms/network/media/img/resize/5ca487ee5d32fb0b9e2ac5ad-linkedin?\" alt=\"Linkedin\" role=\"presentation\">"
+          },
+          {
+            "selector": "img[alt=\"Tik Tok\"]",
+            "snippet": "<img src=\"https://cdn.ferrari.com/cms/network/media/img/resize/628cd2388a4b79293d7c99ff-tiktok?\" alt=\"Tik Tok\" role=\"presentation\">"
+          },
+          {
+            "selector": "img[alt=\"Twitch\"]",
+            "snippet": "<img src=\"https://cdn.ferrari.com/cms/network/media/img/resize/628cd2a7bc2f334e875664a9-twitch?\" alt=\"Twitch\" role=\"presentation\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-valid-attr-value",
+        "impact": "critical",
+        "nodes": 5,
+        "help": "ARIA attributes must conform to valid values",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "f-carousel-editorial f-carousel-navigator[autoplay-timeout=\"7000\"]",
+            "snippet": "<f-carousel-navigator hide-arrows=\"\" transparent=\"\" loop=\"\" manual-change=\"\" autoplay-timeout=\"7000\" theme=\"light\" active-index=\"0\" aria-controls=\"swiper-wrapper-4961b6c84221067610\"></f-carousel-navi…"
+          },
+          {
+            "selector": "f-carousel-editorial f-carousel-navigator[autoplay-timeout=\"7000\"] .f-carousel-navigator__button--active[aria-label=\"Go to slide 1\"][aria-current=\"true\"]",
+            "snippet": "<button class=\" f-carousel-navigator__button f-carousel-navigator__button--active f-carousel-navigator__button--autoplay \" aria-label=\"Go to slide 1\" aria-current=\"true\" aria-controls=\"swiper-wrapper…"
+          },
+          {
+            "selector": "f-carousel-editorial f-carousel-navigator[autoplay-timeout=\"7000\"] .f-carousel-navigator__button[aria-label=\"Go to slide 2\"][aria-current=\"false\"]",
+            "snippet": "<button class=\" f-carousel-navigator__button f-carousel-navigator__button--autoplay \" aria-label=\"Go to slide 2\" aria-current=\"false\" aria-controls=\"swiper-wrapper-4961b6c84221067610\">"
+          },
+          {
+            "selector": "f-carousel-editorial f-carousel-navigator[autoplay-timeout=\"7000\"] .f-carousel-navigator__button[aria-label=\"Go to slide 3\"][aria-current=\"false\"]",
+            "snippet": "<button class=\" f-carousel-navigator__button f-carousel-navigator__button--autoplay \" aria-label=\"Go to slide 3\" aria-current=\"false\" aria-controls=\"swiper-wrapper-4961b6c84221067610\">"
+          },
+          {
+            "selector": "f-carousel-editorial f-carousel-navigator[autoplay-timeout=\"7000\"] button[aria-label=\"Go to slide 4\"]",
+            "snippet": "<button class=\" f-carousel-navigator__button f-carousel-navigator__button--autoplay \" aria-label=\"Go to slide 4\" aria-current=\"false\" aria-controls=\"swiper-wrapper-4961b6c84221067610\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 4,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#acw_wrapper_skiplinks .acw_skiplink[href=\"#\"]:nth-child(2) > span:nth-child(1)",
+            "snippet": "<span>Skip to menu</span>"
+          },
+          {
+            "selector": "#acw_wrapper_skiplinks .acw_skiplink[href=\"#\"]:nth-child(3) > span:nth-child(1)",
+            "snippet": "<span>Skip to content</span>"
+          },
+          {
+            "selector": "#acw_wrapper_skiplinks .acw_skiplink[href=\"#\"]:nth-child(4) > span:nth-child(1)",
+            "snippet": "<span>Skip to footer</span>"
+          },
+          {
+            "selector": ".Header_logo__3zG9o",
+            "snippet": "<div class=\"Header_logo__3zG9o\" data-acw-isnt-panel=\"\" data-acw-skip-text-contrast=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Footer_change-country__2GcKO",
+            "snippet": "<a class=\"Footer_change-country__2GcKO\" title=\"Change country\" aria-label=\"Change country\" href=\"https://www.ferrari.com/choose-your-country?referrer=/en-US&sitemapIdRef=official-ferrari-website&orig…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".fcom-cover-carousel-gw.fcom-cover-carousel.fcom-master:nth-child(2) > .f-cover-carousel-story-container[data-acw-isnt-panel=\"\"][data-acw-skip-text-contrast=\"\"] > f-cover-carousel f-carousel-navigator[autoplay-timeout=\"6000\"] .f-carousel-navigator--dynamic",
+            "snippet": "<nav aria-label=\"carousel navigator\" part=\"wrapper\" class=\"f-carousel-navigator...\" data-acw-isnt-panel=\"\" data-acw-skip-text-c...=\"\" style=\"--f-carousel-navigat...\">"
+          }
+        ]
+      },
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Header_item__1xRhY",
+            "snippet": "<li class=\"Header_item__1xRhY Header_search__m372a\"><button href=\"/search\" data-event-module-slug=\"header\" data-event-type=\"CTA\" data-event-label=\"search\" data-event-target=\"_self\" data-eventcat=\"GW_…"
+          }
+        ]
+      },
+      {
+        "id": "nested-interactive",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Interactive controls must not be nested",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#btn-collections",
+            "snippet": "<div class=\"Footer_nav-title__2k7O1\" tabindex=\"0\" role=\"button\" aria-expanded=\"false\" aria-controls=\"submenu-collections\" id=\"btn-collections\" data-eventcat=\"GW_FOOTER\" data-eventlbl=\"collections\" da…"
+          }
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Select element must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "f-popup-contact-form #country",
+            "snippet": "<select id=\"country\" name=\"country\"> <!--?lit$817829662$--><option value=\"\" selected=\"\" disabled=\"\"><!--?lit$817829662$-->Choose your country or region*</option> <!--?lit$817829662$--> </select>"
+          }
+        ]
+      },
+      {
+        "id": "svg-img-alt",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<svg> elements with an img or image role must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "svg[role=\"img\"]",
+            "snippet": "<svg role=\"img\" aria-labelledby=\"ferrari-logo-svg-title\" viewBox=\"0 0 162 224\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "31b003890874",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "159",
+          "etag": "\"22805-6635704aa727b-gzip\"",
+          "last-modified": "Thu, 24 Dec 2026 01:20:51 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "31b003890874",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "181",
+          "etag": "\"22805-6635704aa727b-gzip\"",
+          "last-modified": "Thu, 24 Dec 2026 01:20:51 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "31b003890874",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "77",
+          "etag": "\"22805-6635704aa727b-gzip\"",
+          "last-modified": "Thu, 24 Dec 2026 01:20:51 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "31b003890874",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "100",
+          "etag": "\"22805-6635704aa727b-gzip\"",
+          "last-modified": "Thu, 24 Dec 2026 01:20:51 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
