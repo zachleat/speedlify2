@@ -1,0 +1,581 @@
+{
+  "url": "https://www.ibm.com/",
+  "name": "IBM",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798238906135,
+  "date": "2026-12-25T22:48:26.135Z",
+  "runId": "2026-12-25T22-22-30-377Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 139486,
+  "error": null,
+  "variance": {
+    "min": 7,
+    "max": 26,
+    "spread": 19,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.ibm.com/",
+    "finalUrl": "https://www.ibm.com/us-en",
+    "redirect": {
+      "from": "https://www.ibm.com/",
+      "to": "https://www.ibm.com/us-en",
+      "chain": [
+        {
+          "url": "https://www.ibm.com/",
+          "status": 303
+        },
+        {
+          "url": "https://www.ibm.com/us-en",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        303
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 8,
+      "accessibility": 81,
+      "best-practices": 54,
+      "seo": 92,
+      "agentic-browsing": 14
+    },
+    "timings": {
+      "fcp": 5012,
+      "lcp": 11845,
+      "si": 16220,
+      "tbt": 4536,
+      "tti": 48393,
+      "cls": 0.377,
+      "ttfb": 665,
+      "maxPotentialFid": 997,
+      "serverResponseTime": 47,
+      "networkRtt": 152.8,
+      "networkServerLatency": 113.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 70.3,
+      "resourceLoadDelay": 1235.4,
+      "resourceLoadDuration": 4,
+      "elementRenderDelay": 25.3
+    },
+    "weight": {
+      "total": 9756717,
+      "requests": 421,
+      "mainDocument": 58975,
+      "byType": {
+        "total": {
+          "bytes": 9756718,
+          "requests": 416
+        },
+        "script": {
+          "bytes": 5474334,
+          "requests": 186
+        },
+        "image": {
+          "bytes": 3122853,
+          "requests": 45
+        },
+        "font": {
+          "bytes": 545859,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 276448,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 274507,
+          "requests": 156
+        },
+        "document": {
+          "bytes": 62717,
+          "requests": 13
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4405453,
+          "requests": 236
+        }
+      },
+      "scripts": 189,
+      "stylesheets": 8,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 27,
+      "bytes": 4328519,
+      "mainThreadMs": 983.2,
+      "top": [
+        {
+          "entity": "IBM Digital Analytics",
+          "bytes": 2895444,
+          "mainThreadMs": 591.6,
+          "byType": {
+            "script": 2688710,
+            "stylesheet": 6898,
+            "other": 2717,
+            "font": 197119
+          },
+          "typedBytes": 2895444
+        },
+        {
+          "entity": "Fastly",
+          "bytes": 393786,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "image": 393786
+          },
+          "typedBytes": 393786
+        },
+        {
+          "entity": "TrustArc",
+          "bytes": 230886,
+          "mainThreadMs": 21.7,
+          "byType": {
+            "script": 68798,
+            "image": 849,
+            "font": 160312,
+            "other": 927
+          },
+          "typedBytes": 230886
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 173057,
+          "mainThreadMs": 63.8,
+          "byType": {
+            "script": 173057
+          },
+          "typedBytes": 173057
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 171423,
+          "mainThreadMs": 78.1,
+          "byType": {
+            "script": 171423
+          },
+          "typedBytes": 171423
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 19281.8,
+      "byGroup": {
+        "scriptEvaluation": 7542.7,
+        "styleLayout": 7414.5,
+        "other": 2136,
+        "scriptParseCompile": 1558.5,
+        "paintCompositeRender": 271.1,
+        "parseHTML": 207.1,
+        "garbageCollection": 151.9
+      },
+      "bootupMs": 8273.4,
+      "longTasks": 20,
+      "longestTaskMs": 997
+    },
+    "dom": {
+      "elements": 2813,
+      "depth": 26,
+      "maxChildren": 74
+    },
+    "waste": {
+      "unusedJsBytes": 1770687,
+      "unusedCssBytes": 1795233,
+      "legacyJsBytes": 56399,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2545,
+      "unminifiedCssBytes": 67607,
+      "renderBlockingMs": 4387,
+      "renderBlockingCount": 19,
+      "poorlyCachedBytes": 5881843.489073845,
+      "poorlyCachedCount": 119
+    },
+    "accessibility": {
+      "failingCount": 7,
+      "applicableCount": 33,
+      "failingNodes": 17,
+      "failing": [
+        {
+          "id": "aria-required-parent",
+          "title": "`[role]`s are not contained by their required parent element",
+          "weight": 10,
+          "nodes": 11
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "aria-required-children",
+          "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 38
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 10
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 18,
+      "redirectMs": 815.4,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 81
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 3015.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-25T22:48:51.362Z",
+      "runtimeMs": 21829.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1696.8,
+    "resourceLoadDelay": 11451.4,
+    "resourceLoadDuration": 1479.6,
+    "elementRenderDelay": 136.9
+  },
+  "field": {
+    "source": "crux",
+    "scope": "landing",
+    "url": "https://www.ibm.com/us-en",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-27",
+      "last": "2026-12-24"
+    },
+    "metrics": {
+      "fcp": {
+        "p75": 3655,
+        "rating": "poor",
+        "distribution": {
+          "good": 23.1,
+          "needsImprovement": 38.4,
+          "poor": 38.5
+        }
+      },
+      "inp": {
+        "p75": 744,
+        "rating": "poor",
+        "distribution": {
+          "good": 30.5,
+          "needsImprovement": 33.5,
+          "poor": 36
+        }
+      },
+      "lcp": {
+        "p75": 4430,
+        "rating": "poor",
+        "distribution": {
+          "good": 38.8,
+          "needsImprovement": 31,
+          "poor": 30.2
+        }
+      },
+      "rtt": {
+        "p75": 222,
+        "rating": null,
+        "distribution": {
+          "good": 23.6,
+          "needsImprovement": 58.8,
+          "poor": 17.6
+        }
+      },
+      "cls": {
+        "p75": 0.13,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 68,
+          "needsImprovement": 24.3,
+          "poor": 7.7
+        }
+      },
+      "ttfb": {
+        "p75": 1440,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 49.2,
+          "needsImprovement": 33,
+          "poor": 17.8
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 58,
+    "passes": 1388,
+    "incomplete": 32,
+    "violationRules": 6,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 51,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "c4d-masthead-logo",
+            "snippet": "<c4d-masthead-logo data-autoid=\"c4d--masthead-logo\" size=\"\" slot=\"brand\"></c4d-masthead-logo>"
+          },
+          {
+            "selector": ".cds--col-lg-6 > div:nth-child(1)",
+            "snippet": "<div>"
+          },
+          {
+            "selector": ".lead-in",
+            "snippet": "<span class=\"lead-in\">"
+          },
+          {
+            "selector": ".cds--col-lg-8",
+            "snippet": "<div class=\"cds--col-lg-8 leadspace-expanded__column leadspace-expanded__column--media\">"
+          },
+          {
+            "selector": ".cds--col",
+            "snippet": "<div class=\"cds--col\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[kind=\"primary\"][target=\"_self\"] > c4d-button-group-item",
+            "snippet": "<c4d-button-group-item target=\"_self\" kind=\"primary\" cta-type=\"local\" data-aem-autoid=\"aem--leadspace_cta-0\" data-video-modal-typ...=\"media-center\" href=\"https://www.ibm.com/...\" data-autoid=\"c4d--bu…"
+          },
+          {
+            "selector": "a[kind=\"tertiary\"][target=\"_blank\"] > c4d-button-group-item",
+            "snippet": "<c4d-button-group-item target=\"_blank\" kind=\"tertiary\" cta-type=\"external\" data-aem-autoid=\"aem--leadspace_cta-1\" data-video-modal-typ...=\"media-center\" href=\"https://ibm.webcasts...\" data-autoid=\"c4…"
+          },
+          {
+            "selector": "c4d-link-list-item-cta",
+            "snippet": "<c4d-link-list-item-cta cta-type=\"local\" icon-placement=\"right\" role=\"listitem\" target=\"_self\" data-video-modal-type=\"media-center\" href=\"https://www.ibm.com/products?lnk=hpfp9us\" data-autoid=\"c4d--l…"
+          }
+        ]
+      },
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "c4d-promo-banner .banner-content",
+            "snippet": "<div class=\"banner-content\" part=\"content\" aria-hidden=\"true\"> <slot></slot> </div>"
+          }
+        ]
+      },
+      {
+        "id": "aria-required-children",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Certain ARIA roles must contain particular children",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "c4d-button-group",
+            "snippet": "<c4d-button-group class=\"leadspace-expanded__action leadspace-expanded__action--button-group\" data-autoid=\"c4d--button-group\" role=\"list\" style=\"--c4d--button-group--item-count: 2;\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" style=\"--c4d-sticky-header-height: 49px;\">"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "c4d-link-list[type=\"vertical\"] .c4d--link-list__list--vertical",
+            "snippet": "<ul part=\"list\" name=\"list\" class=\" c4d--link-list__list--vertical \"> <slot></slot> </ul>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "72cd042a4608",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"58789-663791ed38115-gzip\"",
+          "last-modified": "Fri, 25 Dec 2026 18:01:59 GMT"
+        }
+      },
+      {
+        "hash": "72cd042a4608",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"58789-663791ed38115-gzip\"",
+          "last-modified": "Fri, 25 Dec 2026 18:01:59 GMT"
+        }
+      },
+      {
+        "hash": "72cd042a4608",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"58789-663791ed38115-gzip\"",
+          "last-modified": "Fri, 25 Dec 2026 18:01:59 GMT"
+        }
+      },
+      {
+        "hash": "72cd042a4608",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"58789-663791ed38115-gzip\"",
+          "last-modified": "Fri, 25 Dec 2026 18:01:59 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
