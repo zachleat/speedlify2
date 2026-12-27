@@ -1,0 +1,401 @@
+{
+  "url": "https://remix.run/",
+  "name": "Remix",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798414233872,
+  "date": "2026-12-27T23:30:33.872Z",
+  "runId": "2026-12-27T23-22-04-691Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 46562,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 98,
+    "max": 98,
+    "spread": 0,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://remix.run/",
+    "finalUrl": "https://remix.run/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 99,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1074,
+      "lcp": 1074,
+      "si": 2402,
+      "tbt": 146,
+      "tti": 9525,
+      "cls": 0,
+      "ttfb": 624,
+      "maxPotentialFid": 116,
+      "serverResponseTime": 8,
+      "networkRtt": 2,
+      "networkServerLatency": 24.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9.9,
+      "elementRenderDelay": 232.4
+    },
+    "weight": {
+      "total": 1783428,
+      "requests": 137,
+      "mainDocument": 27720,
+      "byType": {
+        "total": {
+          "bytes": 1783428,
+          "requests": 136
+        },
+        "other": {
+          "bytes": 1201988,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 391616,
+          "requests": 115
+        },
+        "font": {
+          "bytes": 125472,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 30911,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 27720,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 5721,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10383,
+          "requests": 3
+        }
+      },
+      "scripts": 116,
+      "stylesheets": 3,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 10383,
+      "mainThreadMs": 7.5,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 7.4,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "cloudflareinsights.com",
+          "bytes": 36,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 36
+          },
+          "typedBytes": 36
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2483,
+      "byGroup": {
+        "other": 933.8,
+        "styleLayout": 696.4,
+        "scriptEvaluation": 527.8,
+        "paintCompositeRender": 208.4,
+        "parseHTML": 57,
+        "scriptParseCompile": 36.3,
+        "garbageCollection": 23.3
+      },
+      "bootupMs": 478.3,
+      "longTasks": 7,
+      "longestTaskMs": 133
+    },
+    "dom": {
+      "elements": 363,
+      "depth": 15,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 134372,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 28867.6,
+      "poorlyCachedCount": 11
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 31,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 4,
+      "baselineLimitedFeatures": 61
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 2453.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T23:30:42.829Z",
+      "runtimeMs": 7121.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.2,
+    "elementRenderDelay": 355.2
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-29",
+      "last": "2026-12-26"
+    },
+    "metrics": {
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 98.2,
+          "needsImprovement": 1.8,
+          "poor": 0
+        }
+      },
+      "ttfb": {
+        "p75": 1222,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 59.6,
+          "needsImprovement": 25.4,
+          "poor": 15
+        }
+      },
+      "fcp": {
+        "p75": 2285,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 65,
+          "needsImprovement": 19.9,
+          "poor": 15.2
+        }
+      },
+      "inp": {
+        "p75": 454,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 48.9,
+          "needsImprovement": 27.5,
+          "poor": 23.6
+        }
+      },
+      "lcp": {
+        "p75": 2227,
+        "rating": "good",
+        "distribution": {
+          "good": 78.9,
+          "needsImprovement": 14,
+          "poor": 7.1
+        }
+      },
+      "rtt": {
+        "p75": 213,
+        "rating": null,
+        "distribution": {
+          "good": 22.5,
+          "needsImprovement": 62,
+          "poor": 15.5
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "fly",
+      "name": "Fly.io",
+      "icon": "Flydotio",
+      "source": "fly-request-id"
+    },
+    "headers": {
+      "fly-request-id": "01MAWXEXXH2RJN6P7QS5GEN2XS-iad",
+      "server": "Fly/4477299af (2026-12-18)",
+      "via": "1.1 fly.io, 1.1 varnish",
+      "x-served-by": "cache-iad-khef600045-IAD"
+    },
+    "violations": 3,
+    "passes": 634,
+    "incomplete": 70,
+    "violationRules": 3,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".rmxc-68k2ttmt3qpe",
+            "snippet": "<h3 class=\"rmxc-68k2ttmt3qpe\">Build a complete server with Web APIs</h3>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".rmxc-npybbeksvokt",
+            "snippet": "<button type=\"button\" aria-label=\"Choose a package runner\" class=\"rmxc-npybbeksvokt\" aria-haspopup=\"listbox\" aria-expanded=\"false\" aria-controls=\"c3-list\" aria-describedby=\"m1\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "pre",
+            "snippet": "<pre class=\"rmxc-9ntdr14rvohk\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6155475c9e20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "f1603848ee46",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "f1603848ee46",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "f1603848ee46",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
