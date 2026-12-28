@@ -1,0 +1,510 @@
+{
+  "url": "https://www.netflix.com/",
+  "name": "Netflix",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798420989538,
+  "date": "2026-12-28T01:23:09.538Z",
+  "runId": "2026-12-28T01-23-08-436Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 210853,
+  "error": null,
+  "variance": {
+    "min": 48,
+    "max": 52,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.netflix.com/",
+    "finalUrl": "https://www.netflix.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 52,
+      "accessibility": 87,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 2242,
+      "lcp": 4299,
+      "si": 6140,
+      "tbt": 1387,
+      "tti": 24678,
+      "cls": 0,
+      "ttfb": 675,
+      "maxPotentialFid": 453,
+      "serverResponseTime": 434,
+      "networkRtt": 31.1,
+      "networkServerLatency": 83.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 436.7,
+      "resourceLoadDelay": 56,
+      "resourceLoadDuration": 38.1,
+      "elementRenderDelay": 102.1
+    },
+    "weight": {
+      "total": 3683222,
+      "requests": 124,
+      "mainDocument": 112106,
+      "byType": {
+        "total": {
+          "bytes": 3683222,
+          "requests": 124
+        },
+        "script": {
+          "bytes": 2169416,
+          "requests": 37
+        },
+        "font": {
+          "bytes": 715223,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 341637,
+          "requests": 21
+        },
+        "other": {
+          "bytes": 232199,
+          "requests": 45
+        },
+        "document": {
+          "bytes": 187465,
+          "requests": 11
+        },
+        "stylesheet": {
+          "bytes": 37282,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3557608,
+          "requests": 111
+        }
+      },
+      "scripts": 37,
+      "stylesheets": 3,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 2735385,
+      "mainThreadMs": 762.7,
+      "top": [
+        {
+          "entity": "NetFlix",
+          "bytes": 1687713,
+          "mainThreadMs": 497.2,
+          "byType": {
+            "script": 1135572,
+            "stylesheet": 1775,
+            "other": 209188,
+            "image": 177632,
+            "font": 163546
+          },
+          "typedBytes": 1687713
+        },
+        {
+          "entity": "nflxso.net",
+          "bytes": 678602,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 161625,
+            "font": 516977
+          },
+          "typedBytes": 678602
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 367825,
+          "mainThreadMs": 262.2,
+          "byType": {
+            "other": 367825
+          },
+          "typedBytes": 367825
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 1089,
+          "mainThreadMs": 3.2,
+          "byType": {
+            "script": 1089
+          },
+          "typedBytes": 1089
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 156,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 156
+          },
+          "typedBytes": 156
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 6080.8,
+      "byGroup": {
+        "scriptEvaluation": 3308.3,
+        "other": 1151.4,
+        "scriptParseCompile": 840.7,
+        "styleLayout": 332.6,
+        "paintCompositeRender": 176.1,
+        "garbageCollection": 162.3,
+        "parseHTML": 109.2
+      },
+      "bootupMs": 3911.2,
+      "longTasks": 20,
+      "longestTaskMs": 453
+    },
+    "dom": {
+      "elements": 923,
+      "depth": 25,
+      "maxChildren": 33
+    },
+    "waste": {
+      "unusedJsBytes": 861839,
+      "unusedCssBytes": 26565,
+      "legacyJsBytes": 8911,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1529,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 842452.7337345113,
+      "poorlyCachedCount": 36
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 24,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 20
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 38,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 43
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 2747.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T01:23:28.723Z",
+      "runtimeMs": 16598.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 707.2,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 5744.3,
+    "elementRenderDelay": 35.9
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-29",
+      "last": "2026-12-26"
+    },
+    "metrics": {
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 96.1,
+          "needsImprovement": 1.1,
+          "poor": 2.7
+        }
+      },
+      "ttfb": {
+        "p75": 845,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 71.8,
+          "needsImprovement": 24.1,
+          "poor": 4.1
+        }
+      },
+      "fcp": {
+        "p75": 1660,
+        "rating": "good",
+        "distribution": {
+          "good": 78.5,
+          "needsImprovement": 14.7,
+          "poor": 6.9
+        }
+      },
+      "inp": {
+        "p75": 163,
+        "rating": "good",
+        "distribution": {
+          "good": 80.8,
+          "needsImprovement": 13.4,
+          "poor": 5.8
+        }
+      },
+      "lcp": {
+        "p75": 1854,
+        "rating": "good",
+        "distribution": {
+          "good": 85.9,
+          "needsImprovement": 8.9,
+          "poor": 5.2
+        }
+      },
+      "rtt": {
+        "p75": 142,
+        "rating": null,
+        "distribution": {
+          "good": 46,
+          "needsImprovement": 44.3,
+          "poor": 9.8
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Envoy",
+      "detailIcon": "Envoyproxy",
+      "source": "server"
+    },
+    "headers": {
+      "server": "envoy",
+      "via": "2 i-0df587aea2a0b777b (us-east-2), 1.1 c000.mia006.ix.nflxvideo.net (FTL-L4-F5nM)"
+    },
+    "violations": 18,
+    "passes": 1076,
+    "incomplete": 38,
+    "violationRules": 6,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 13,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".default-ltr-iqcdef-cache-slza4h > div:nth-child(1)",
+            "snippet": "<div><h1 data-uia=\"nmhp-hero-headline\" data-headline-variant=\"control\" class=\"hcw-ltr-iqcdef-cache-1ttrzps e8zmz550\">Unlimited movies, TV shows, and more</h1><p class=\"hcw-ltr-iqcdef-cache-1tss235 e8…"
+          },
+          {
+            "selector": ".default-ltr-iqcdef-cache-bz4hbi > .hcw-ltr-iqcdef-cache-o52mr9[data-layout=\"wrapper\"] > .e1rk860t0.hcw-ltr-iqcdef-cache-1tdwc78[data-layout=\"container\"] > .elwvmhr0.hcw-ltr-iqcdef-cache-3wtymp[data-layout=\"item\"]:nth-child(1)",
+            "snippet": "<div style=\"--hcw--layout-shared...\" data-layout=\"item\" class=\"elwvmhr0 hcw-ltr-iqc...\">"
+          },
+          {
+            "selector": "div[data-uia=\"nmhp-top-10\"] > div:nth-child(1)",
+            "snippet": "<div><h2 class=\"hcw-ltr-iqcdef-cache-1vv2fce e8zmz550\">Trending Now</h2></div>"
+          },
+          {
+            "selector": "#nmhp-full-value-props > .elwvmhr0.hcw-ltr-iqcdef-cache-3wtymp[data-layout=\"item\"]",
+            "snippet": "<div style=\"--hcw--layout-shared--padding:0px;--hcw--layout-shared--width:calc(100% - 0px)\" data-layout=\"item\" class=\"elwvmhr0 hcw-ltr-iqcdef-cache-3wtymp e1kkan1f0\"><h2 class=\"hcw-ltr-iqcdef-cache-1…"
+          },
+          {
+            "selector": ".elwvmhr0.hcw-ltr-iqcdef-cache-3wtymp[data-layout=\"item\"]:nth-child(1) > .default-ltr-iqcdef-cache-19slw8k.e1g1vhz91[dir=\"ltr\"] > div > .hcw-ltr-iqcdef-cache-o52mr9[data-layout=\"wrapper\"] > .e1rk860t0.hcw-ltr-iqcdef-cache-1tdwc78[data-layout=\"container\"] > .elwvmhr0.hcw-ltr-iqcdef-cache-3wtymp[data-layout=\"item\"]:nth-child(1)",
+            "snippet": "<div style=\"--hcw--layout-shared--padding:0px;--hcw--layout-shared--width:calc(100% - 0px)\" data-layout=\"item\" class=\"elwvmhr0 hcw-ltr-iqcdef-cache-3wtymp e1kkan1f0\"><h3 class=\"hcw-ltr-iqcdef-cache-m…"
+          }
+        ]
+      },
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".default-ltr-iqcdef-cache-17hs6dg",
+            "snippet": "<div aria-hidden=\"true\" class=\"default-ltr-iqcdef-cache-17hs6dg egpstn40 nav-animation-enter-done\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".default-ltr-iqcdef-cache-1josprq > .default-ltr-iqcdef-cache-noi56b.e5e63l02 > form > .default-ltr-iqcdef-cache-18zqjlh.e5e63l01",
+            "snippet": "<h3 class=\"default-ltr-iqcdef-cache-18zqjlh e5e63l01\">Ready to watch? Enter your email to create or restart your membership.</h3>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" class=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".default-ltr-iqcdef-cache-1josprq > .default-ltr-iqcdef-cache-noi56b.e5e63l02 > form",
+            "snippet": "<form aria-label=\"Sign up or restart your membership with Netflix.\" method=\"post\" data-uia=\"email-form\" class=\"hcw-ltr-iqcdef-cache-12vu0mq e1ejc77y0\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9f661b32cb37",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "5d73b14e0f1b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "52acdd9bf93b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "446041105675",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "dadc333d4462",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
