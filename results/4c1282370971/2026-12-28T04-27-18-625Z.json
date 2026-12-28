@@ -1,0 +1,361 @@
+{
+  "url": "https://claude.ai/",
+  "name": "Claude",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798432038625,
+  "date": "2026-12-28T04:27:18.625Z",
+  "runId": "2026-12-28T04-27-11-510Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 203257,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://claude.ai/",
+    "finalUrl": "https://claude.ai/login",
+    "redirect": {
+      "from": "https://claude.ai/",
+      "to": "https://claude.ai/login",
+      "chain": [
+        {
+          "url": "https://claude.ai/",
+          "status": 302
+        },
+        {
+          "url": "https://claude.ai/login",
+          "status": 307
+        },
+        {
+          "url": "https://claude.ai/",
+          "status": 302
+        },
+        {
+          "url": "https://claude.ai/login",
+          "status": 307
+        }
+      ],
+      "statuses": [
+        302,
+        307,
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 3
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 63,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 2403,
+      "lcp": 2403,
+      "si": 4411,
+      "tbt": 4166,
+      "tti": 13434,
+      "cls": 0,
+      "ttfb": 471,
+      "maxPotentialFid": 1388,
+      "serverResponseTime": 10,
+      "networkRtt": 14.5,
+      "networkServerLatency": 34.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 272.2,
+      "elementRenderDelay": 487.2
+    },
+    "weight": {
+      "total": 5274453,
+      "requests": 197,
+      "mainDocument": 103309,
+      "byType": {
+        "total": {
+          "bytes": 5270992,
+          "requests": 187
+        },
+        "other": {
+          "bytes": 2883741,
+          "requests": 128
+        },
+        "script": {
+          "bytes": 1525926,
+          "requests": 43
+        },
+        "document": {
+          "bytes": 447453,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 397047,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 16765,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 60,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 5060961,
+          "requests": 171
+        }
+      },
+      "scripts": 47,
+      "stylesheets": 2,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 3963463,
+      "mainThreadMs": 592.3,
+      "top": [
+        {
+          "entity": "anthropic.com",
+          "bytes": 3612883,
+          "mainThreadMs": 512.2,
+          "byType": {
+            "script": 418167,
+            "stylesheet": 16100,
+            "other": 2965038,
+            "font": 213518,
+            "image": 60
+          },
+          "typedBytes": 3612883
+        },
+        {
+          "entity": "hcaptcha.com",
+          "bytes": 241363,
+          "mainThreadMs": 59.9,
+          "byType": {
+            "script": 238037,
+            "other": 3326
+          },
+          "typedBytes": 241363
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 109217,
+          "mainThreadMs": 20.2,
+          "byType": {
+            "script": 107999,
+            "other": 553,
+            "stylesheet": 665
+          },
+          "typedBytes": 109217
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 11027.5,
+      "byGroup": {
+        "scriptEvaluation": 6537.1,
+        "styleLayout": 2066.4,
+        "other": 1696.8,
+        "parseHTML": 373.1,
+        "paintCompositeRender": 138.8,
+        "garbageCollection": 109.4,
+        "scriptParseCompile": 105.9
+      },
+      "bootupMs": 5830.6,
+      "longTasks": 20,
+      "longestTaskMs": 1388
+    },
+    "dom": {
+      "elements": 1030,
+      "depth": 25,
+      "maxChildren": 23
+    },
+    "waste": {
+      "unusedJsBytes": 162982,
+      "unusedCssBytes": 19738,
+      "legacyJsBytes": 15452,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 244421.19166666668,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 30,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1071.4,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 125
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 2197.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T04:27:22.921Z",
+      "runtimeMs": 15841.3
+    }
+  },
+  "field": {
+    "source": "crux",
+    "scope": "landing",
+    "url": "https://claude.ai/login",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-29",
+      "last": "2026-12-26"
+    },
+    "metrics": {
+      "ttfb": {
+        "p75": 485,
+        "rating": "good",
+        "distribution": {
+          "good": 85.5,
+          "needsImprovement": 9.8,
+          "poor": 4.7
+        }
+      },
+      "fcp": {
+        "p75": 1485,
+        "rating": "good",
+        "distribution": {
+          "good": 80.6,
+          "needsImprovement": 10.6,
+          "poor": 8.8
+        }
+      },
+      "inp": {
+        "p75": 132,
+        "rating": "good",
+        "distribution": {
+          "good": 85.3,
+          "needsImprovement": 11.2,
+          "poor": 3.5
+        }
+      },
+      "lcp": {
+        "p75": 1511,
+        "rating": "good",
+        "distribution": {
+          "good": 86.9,
+          "needsImprovement": 6.6,
+          "poor": 6.6
+        }
+      },
+      "rtt": {
+        "p75": 196,
+        "rating": null,
+        "distribution": {
+          "good": 28.1,
+          "needsImprovement": 56.8,
+          "poor": 15.1
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 98.4,
+          "needsImprovement": 1.3,
+          "poor": 0.4
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a70dd4ae6c8e828c-IAD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.1",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "12a75eb7436d",
+        "nonce": "55d18d4d4eec",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
