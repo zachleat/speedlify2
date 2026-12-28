@@ -1,0 +1,536 @@
+{
+  "url": "https://www.nerdwallet.com/",
+  "name": "NerdWallet",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798464517494,
+  "date": "2026-12-28T13:28:37.494Z",
+  "runId": "2026-12-28T13-24-28-173Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 265556,
+  "error": null,
+  "variance": {
+    "min": 71,
+    "max": 72,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.nerdwallet.com/",
+    "finalUrl": "https://www.nerdwallet.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 72,
+      "accessibility": 85,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1768,
+      "lcp": 2395,
+      "si": 2642,
+      "tbt": 1240,
+      "tti": 14169,
+      "cls": 0,
+      "ttfb": 669,
+      "maxPotentialFid": 339,
+      "serverResponseTime": 105,
+      "networkRtt": 28.6,
+      "networkServerLatency": 105.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 107.6,
+      "resourceLoadDelay": 102.4,
+      "resourceLoadDuration": 90.9,
+      "elementRenderDelay": 77.7
+    },
+    "weight": {
+      "total": 2099251,
+      "requests": 149,
+      "mainDocument": 182424,
+      "byType": {
+        "total": {
+          "bytes": 2090101,
+          "requests": 129
+        },
+        "script": {
+          "bytes": 1508431,
+          "requests": 40
+        },
+        "image": {
+          "bytes": 259297,
+          "requests": 41
+        },
+        "document": {
+          "bytes": 182424,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 76140,
+          "requests": 42
+        },
+        "font": {
+          "bytes": 63809,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1053931,
+          "requests": 36
+        }
+      },
+      "scripts": 40,
+      "stylesheets": 0,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 1053974,
+      "mainThreadMs": 287,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 566420,
+          "mainThreadMs": 132.1,
+          "byType": {
+            "script": 566420
+          },
+          "typedBytes": 566420
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 241992,
+          "mainThreadMs": 98.8,
+          "byType": {
+            "script": 241972,
+            "image": 20
+          },
+          "typedBytes": 241992
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 234567,
+          "mainThreadMs": 56.1,
+          "byType": {
+            "script": 155180,
+            "other": 57047,
+            "image": 22340
+          },
+          "typedBytes": 234567
+        },
+        {
+          "entity": "browser-intake-datadoghq.com",
+          "bytes": 5291,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 5291
+          },
+          "typedBytes": 5291
+        },
+        {
+          "entity": "Gravatar",
+          "bytes": 5154,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 5154
+          },
+          "typedBytes": 5154
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 16651,
+      "byGroup": {
+        "other": 7945.8,
+        "scriptEvaluation": 3866.6,
+        "paintCompositeRender": 2392.2,
+        "styleLayout": 1884.9,
+        "scriptParseCompile": 236.9,
+        "garbageCollection": 187.5,
+        "parseHTML": 137
+      },
+      "bootupMs": 3830.1,
+      "longTasks": 17,
+      "longestTaskMs": 339
+    },
+    "dom": {
+      "elements": 2663,
+      "depth": 16,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 698792,
+      "unusedCssBytes": 31617,
+      "legacyJsBytes": 31737,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 324423.1833333333,
+      "poorlyCachedCount": 18
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 29,
+      "failingNodes": 11,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 4
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 63
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 2684.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T13:29:44.154Z",
+      "runtimeMs": 64950.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.3,
+    "resourceLoadDelay": 14,
+    "resourceLoadDuration": 1555.5,
+    "elementRenderDelay": 27.2
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-29",
+      "last": "2026-12-26"
+    },
+    "metrics": {
+      "rtt": {
+        "p75": 146,
+        "rating": null,
+        "distribution": {
+          "good": 32.5,
+          "needsImprovement": 57.8,
+          "poor": 9.7
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 97,
+          "needsImprovement": 1.9,
+          "poor": 1.1
+        }
+      },
+      "ttfb": {
+        "p75": 567,
+        "rating": "good",
+        "distribution": {
+          "good": 83.1,
+          "needsImprovement": 10.2,
+          "poor": 6.7
+        }
+      },
+      "fcp": {
+        "p75": 985,
+        "rating": "good",
+        "distribution": {
+          "good": 88.8,
+          "needsImprovement": 6,
+          "poor": 5.3
+        }
+      },
+      "inp": {
+        "p75": 139,
+        "rating": "good",
+        "distribution": {
+          "good": 83.5,
+          "needsImprovement": 12.6,
+          "poor": 3.9
+        }
+      },
+      "lcp": {
+        "p75": 1357,
+        "rating": "good",
+        "distribution": {
+          "good": 89.2,
+          "needsImprovement": 6.6,
+          "poor": 4.2
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "cf-ray": "a710ef24dc785f98-ATL",
+      "server": "cloudflare",
+      "x-vercel-id": "iad1::iad1::tjc6p-1798464779039-4f48cb3608d3"
+    },
+    "violations": 11,
+    "passes": 1818,
+    "incomplete": 64,
+    "violationRules": 5,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#panel-banking > .max-md\\:-mx-4.max-md\\:snap-x.max-md\\:snap-mandatory > .md\\:grid.md\\:items-stretch.md\\:grid-cols-3 > .min-h-0.w-80.max-w-80:nth-child(1) > .min-h-\\[180px\\].pt-\\[26px\\].pb-4 > .-top-\\[14px\\].left-4.z-50",
+            "snippet": "<span class=\"text-green absolute -top-[14px] left-4 z-50 inline-block rounded-full border border-[#A8EA4C] bg-[#E5FFC0] px-3 py-1 text-[13px] leading-[150%] font-medium lg:left-6\" aria-label=\"Compare…"
+          },
+          {
+            "selector": "#panel-banking > .max-md\\:-mx-4.max-md\\:snap-x.max-md\\:snap-mandatory > .md\\:grid.md\\:items-stretch.md\\:grid-cols-3 > .min-h-0.w-80.max-w-80:nth-child(1) > .min-h-\\[180px\\].pt-\\[26px\\].pb-4 > .\\@container.min-w-0.w-full > .grid-cols-1.items-baseline.gap-x-2 > .text-neutral-dark.\\@min-\\[16\\.5rem\\]\\:text-right.text-\\[20px\\]",
+            "snippet": "<span class=\"hp-fade-element text-neutral-dark block shrink-0 text-left text-[20px] leading-[130%] font-medium -tracking-[0.2px] opacity-0 lg:text-2xl @min-[16.5rem]:w-full @min-[16.5rem]:text-right\"…"
+          },
+          {
+            "selector": "#panel-banking > .max-md\\:-mx-4.max-md\\:snap-x.max-md\\:snap-mandatory > .md\\:grid.md\\:items-stretch.md\\:grid-cols-3 > .min-h-0.w-80.max-w-80:nth-child(2) > .min-h-\\[180px\\].pt-\\[26px\\].pb-4 > .\\@container.min-w-0.w-full > .grid-cols-1.items-baseline.gap-x-2 > .text-neutral-dark.\\@min-\\[16\\.5rem\\]\\:text-right.text-\\[20px\\]",
+            "snippet": "<span class=\"hp-fade-element text-neutral-dark block shrink-0 text-left text-[20px] leading-[130%] font-medium -tracking-[0.2px] opacity-0 lg:text-2xl @min-[16.5rem]:w-full @min-[16.5rem]:text-right\"…"
+          },
+          {
+            "selector": "#panel-banking > .max-md\\:-mx-4.max-md\\:snap-x.max-md\\:snap-mandatory > .md\\:grid.md\\:items-stretch.md\\:grid-cols-3 > .min-h-0.w-80.max-w-80:nth-child(3) > .min-h-\\[180px\\].pt-\\[26px\\].pb-4 > .\\@container.min-w-0.w-full > .grid-cols-1.items-baseline.gap-x-2 > .text-neutral-dark.\\@min-\\[16\\.5rem\\]\\:text-right.text-\\[20px\\]",
+            "snippet": "<span class=\"hp-fade-element text-neutral-dark block shrink-0 text-left text-[20px] leading-[130%] font-medium -tracking-[0.2px] opacity-0 lg:text-2xl @min-[16.5rem]:w-full @min-[16.5rem]:text-right\"…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#panel-banking > .max-md\\:-mx-4.max-md\\:snap-x.max-md\\:snap-mandatory > .md\\:grid.md\\:items-stretch.md\\:grid-cols-3 > .min-h-0.w-80.max-w-80:nth-child(1) > .min-h-\\[180px\\].pt-\\[26px\\].pb-4",
+            "snippet": "<a href=\"https://www.nerdwall...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"group relative flex ...\" aria-label=\"Compare Savings rate...\">"
+          },
+          {
+            "selector": "#panel-banking > .max-md\\:-mx-4.max-md\\:snap-x.max-md\\:snap-mandatory > .md\\:grid.md\\:items-stretch.md\\:grid-cols-3 > .min-h-0.w-80.max-w-80:nth-child(2) > .min-h-\\[180px\\].pt-\\[26px\\].pb-4",
+            "snippet": "<a href=\"https://www.nerdwall...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"group relative flex ...\" aria-label=\"Compare CD Rates - B...\">"
+          },
+          {
+            "selector": "#panel-banking > .max-md\\:-mx-4.max-md\\:snap-x.max-md\\:snap-mandatory > .md\\:grid.md\\:items-stretch.md\\:grid-cols-3 > .min-h-0.w-80.max-w-80:nth-child(3) > .min-h-\\[180px\\].pt-\\[26px\\].pb-4",
+            "snippet": "<a href=\"https://www.nerdwall...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"group relative flex ...\" aria-label=\"Compare Money Market...\">"
+          },
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://www.nerdwallet.com/p/privacy-policy\" aria-label=\"More information about your privacy, opens in a new tab\" rel=\"noopener\" target=\"_blank\">Privacy policy<…"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#sideBarEntry",
+            "snippet": "<label id=\"sideBarEntry\" for=\"navPanelTree\" aria-label=\"Open navigation pane...\" data-role=\"button\" tabindex=\"0\" class=\"p-2 mr-4 lg:ml-4 cur...\" data-nw-tracking=\"{\"click\":{\"event\":\"E...\">"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://www.nerdwallet.com/p/privacy-policy\" aria-label=\"More information about your privacy, opens in a new tab\" rel=\"noopener\" target=\"_blank\">Privacy policy<…"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".snap-x",
+            "snippet": "<div class=\"snap-x snap-mandatory overflow-x-auto overflow-y-visible scroll-smooth py-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "01882503afc5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "362",
+          "cf-cache-status": "DYNAMIC",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "01882503afc5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "427",
+          "cf-cache-status": "DYNAMIC",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "01882503afc5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "492",
+          "cf-cache-status": "DYNAMIC",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "01882503afc5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "558",
+          "cf-cache-status": "DYNAMIC",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "01882503afc5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "622",
+          "cf-cache-status": "DYNAMIC",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
