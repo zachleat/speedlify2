@@ -1,0 +1,407 @@
+{
+  "url": "https://www.oracle.com/",
+  "name": "Oracle",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798492966559,
+  "date": "2026-12-28T21:22:46.559Z",
+  "runId": "2026-12-28T21-22-40-459Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 36372,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://www.oracle.com/",
+    "finalUrl": "https://www.oracle.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 43,
+      "accessibility": 96,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2305,
+      "lcp": 8245,
+      "si": 4658,
+      "tbt": 1692,
+      "tti": 10701,
+      "cls": 0,
+      "ttfb": 645,
+      "maxPotentialFid": 537,
+      "serverResponseTime": 56,
+      "networkRtt": 11.8,
+      "networkServerLatency": 122.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 148.2,
+      "elementRenderDelay": 816.1
+    },
+    "weight": {
+      "total": 1509993,
+      "requests": 57,
+      "mainDocument": 15814,
+      "byType": {
+        "total": {
+          "bytes": 1508601,
+          "requests": 54
+        },
+        "script": {
+          "bytes": 640752,
+          "requests": 27
+        },
+        "image": {
+          "bytes": 511452,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 147430,
+          "requests": 12
+        },
+        "font": {
+          "bytes": 147095,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 46058,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 15814,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 187059,
+          "requests": 17
+        }
+      },
+      "scripts": 28,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 7,
+      "bytes": 187059,
+      "mainThreadMs": 517.7,
+      "top": [
+        {
+          "entity": "mPulse",
+          "bytes": 65509,
+          "mainThreadMs": 484.7,
+          "byType": {
+            "script": 60764,
+            "other": 4745
+          },
+          "typedBytes": 65509
+        },
+        {
+          "entity": "oracleinfinity.io",
+          "bytes": 55369,
+          "mainThreadMs": 19.2,
+          "byType": {
+            "script": 53589,
+            "other": 879,
+            "image": 901
+          },
+          "typedBytes": 55369
+        },
+        {
+          "entity": "TrustArc",
+          "bytes": 47175,
+          "mainThreadMs": 11.5,
+          "byType": {
+            "script": 46710,
+            "other": 465
+          },
+          "typedBytes": 47175
+        },
+        {
+          "entity": "YouTube",
+          "bytes": 17305,
+          "mainThreadMs": 1.8,
+          "byType": {
+            "script": 17305
+          },
+          "typedBytes": 17305
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 802,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 802
+          },
+          "typedBytes": 802
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7728.8,
+      "byGroup": {
+        "scriptEvaluation": 4798.3,
+        "other": 1644,
+        "styleLayout": 727.8,
+        "paintCompositeRender": 225.8,
+        "garbageCollection": 118.8,
+        "scriptParseCompile": 118.3,
+        "parseHTML": 95.8
+      },
+      "bootupMs": 4596.4,
+      "longTasks": 20,
+      "longestTaskMs": 537
+    },
+    "dom": {
+      "elements": 565,
+      "depth": 14,
+      "maxChildren": 27
+    },
+    "waste": {
+      "unusedJsBytes": 92304,
+      "unusedCssBytes": 40887,
+      "legacyJsBytes": 34800,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1092,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 972851.5816666668,
+      "poorlyCachedCount": 32
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 29,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 8
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 118
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 2935,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T21:22:49.886Z",
+      "runtimeMs": 12907.3
+    }
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-30",
+      "last": "2026-12-27"
+    },
+    "metrics": {
+      "inp": {
+        "p75": 191,
+        "rating": "good",
+        "distribution": {
+          "good": 76.5,
+          "needsImprovement": 20.5,
+          "poor": 3.1
+        }
+      },
+      "lcp": {
+        "p75": 2103,
+        "rating": "good",
+        "distribution": {
+          "good": 80.6,
+          "needsImprovement": 10.8,
+          "poor": 8.6
+        }
+      },
+      "rtt": {
+        "p75": 213,
+        "rating": null,
+        "distribution": {
+          "good": 20.9,
+          "needsImprovement": 63.6,
+          "poor": 15.5
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 97.5,
+          "needsImprovement": 0.8,
+          "poor": 1.7
+        }
+      },
+      "ttfb": {
+        "p75": 496,
+        "rating": "good",
+        "distribution": {
+          "good": 85,
+          "needsImprovement": 10.5,
+          "poor": 4.5
+        }
+      },
+      "fcp": {
+        "p75": 1208,
+        "rating": "good",
+        "distribution": {
+          "good": 86.9,
+          "needsImprovement": 7.9,
+          "poor": 5.2
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 7,
+    "passes": 36,
+    "incomplete": 0,
+    "violationRules": 2,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 6,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1>Technical Difficulties</h1>"
+          },
+          {
+            "selector": ".incident-number:nth-child(4)",
+            "snippet": "<p class=\"incident-number\"> Site Accessed: <span id=\"url-display\"><b>https://www.oracle.com/</b></span> </p>"
+          },
+          {
+            "selector": "p:nth-child(5)",
+            "snippet": "<p>This site is experiencing a technical difficulty. We are aware of the issue and are working as quickly as possible to correct the problem. </p>"
+          },
+          {
+            "selector": "p:nth-child(6)",
+            "snippet": "<p>We apologize for any inconvenience this may have caused.</p>"
+          },
+          {
+            "selector": ".contact-info",
+            "snippet": "<div class=\"contact-info\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" class=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ccd9431ca639",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 07 Dec 2026 17:41:26 GMT"
+        }
+      },
+      {
+        "hash": "71e900827b74",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
