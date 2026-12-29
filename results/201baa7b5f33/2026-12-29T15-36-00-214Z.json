@@ -1,0 +1,426 @@
+{
+  "url": "https://any.digital/",
+  "name": "any.digital",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798558560214,
+  "date": "2026-12-29T15:36:00.214Z",
+  "runId": "2026-12-29T15-22-57-917Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 34499,
+  "error": null,
+  "variance": {
+    "min": 92,
+    "max": 92,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://any.digital/",
+    "finalUrl": "https://www.any.digital/",
+    "redirect": {
+      "from": "https://any.digital/",
+      "to": "https://www.any.digital/",
+      "chain": [
+        {
+          "url": "https://any.digital/",
+          "status": 302
+        },
+        {
+          "url": "https://www.any.digital/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "host",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 92,
+      "accessibility": 85,
+      "best-practices": 92,
+      "seo": 82,
+      "agentic-browsing": 95
+    },
+    "timings": {
+      "fcp": 2490,
+      "lcp": 2490,
+      "si": 2490,
+      "tbt": 40,
+      "tti": 5538,
+      "cls": 0.099,
+      "ttfb": 632,
+      "maxPotentialFid": 128,
+      "serverResponseTime": 32,
+      "networkRtt": 0.1,
+      "networkServerLatency": 144.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 69.5,
+      "elementRenderDelay": 92.9
+    },
+    "weight": {
+      "total": 379710,
+      "requests": 32,
+      "mainDocument": 1477,
+      "byType": {
+        "total": {
+          "bytes": 372194,
+          "requests": 31
+        },
+        "script": {
+          "bytes": 323555,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 35887,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 9757,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 2173,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 822,
+          "requests": 10
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 370195,
+          "requests": 28
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 5,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 7,
+      "bytes": 369375,
+      "mainThreadMs": 66.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 311675,
+          "mainThreadMs": 60.4,
+          "byType": {
+            "script": 311675
+          },
+          "typedBytes": 311675
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 43115,
+          "mainThreadMs": 4.7,
+          "byType": {
+            "stylesheet": 35624,
+            "script": 7491
+          },
+          "typedBytes": 43115
+        },
+        {
+          "entity": "gstatic.com",
+          "bytes": 9072,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 9072
+          },
+          "typedBytes": 9072
+        },
+        {
+          "entity": "zgo.at",
+          "bytes": 4389,
+          "mainThreadMs": 1.8,
+          "byType": {
+            "script": 4389
+          },
+          "typedBytes": 4389
+        },
+        {
+          "entity": "awesome.me",
+          "bytes": 685,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 685
+          },
+          "typedBytes": 685
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 662.8,
+      "byGroup": {
+        "other": 293.1,
+        "scriptEvaluation": 261.7,
+        "scriptParseCompile": 44.7,
+        "styleLayout": 26.8,
+        "parseHTML": 18.6,
+        "paintCompositeRender": 10,
+        "garbageCollection": 7.8
+      },
+      "bootupMs": 293.6,
+      "longTasks": 3,
+      "longestTaskMs": 128
+    },
+    "dom": {
+      "elements": 56,
+      "depth": 8,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 145863,
+      "unusedCssBytes": 18383,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1074,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 5218.7,
+      "poorlyCachedCount": 14
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 8
+        },
+        {
+          "id": "object-alt",
+          "title": "`<object>` elements do not have alternate text",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 8
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 783.9,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 30
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 3025,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T15:36:27.700Z",
+      "runtimeMs": 4629.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "build-awesome",
+      "name": "Build Awesome",
+      "icon": "BuildAwesome",
+      "version": null,
+      "source": "meta",
+      "raw": "Build Awesome One Starter (https://starter.buildawesome.one/)"
+    },
+    "probe": {
+      "metas": [
+        "Build Awesome One Starter (https://starter.buildawesome.one/)"
+      ],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a719e1805b7f9007-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 11,
+    "passes": 116,
+    "incomplete": 1,
+    "violationRules": 4,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 8,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[title=\"github.com\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=github.com&amp;sz=64\">"
+          },
+          {
+            "selector": "a[title=\"mastodon.social\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=mastodon.social&amp;sz=64\">"
+          },
+          {
+            "selector": "a[title=\"behance.net\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=behance.net&amp;sz=64\">"
+          },
+          {
+            "selector": "li:nth-child(5) > a > i > img",
+            "snippet": "<img src=\"https://build.awesome.me/favicon.svg\">"
+          },
+          {
+            "selector": "a[title=\"codepen.io\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=codepen.io&amp;sz=64\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "nav:nth-child(1)",
+            "snippet": "<nav class=\"container\"> <ul><li><a href=\"/\" class=\"contrast\">Anydigital</a></li></ul> </nav>"
+          }
+        ]
+      },
+      {
+        "id": "object-alt",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<object> elements must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/object-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "object",
+            "snippet": "<object data=\"https://buildawesome.one/gh-content.svg\" class=\"dark-auto\"></object>"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "209d549e17a5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"515869410c34f02726303aa500760f0b-ssl\""
+        }
+      },
+      {
+        "hash": "209d549e17a5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13353",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31522648",
+          "etag": "W/\"515869410c34f02726303aa500760f0b-ssl\""
+        }
+      },
+      {
+        "hash": "209d549e17a5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13358",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31522643",
+          "etag": "W/\"515869410c34f02726303aa500760f0b-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
