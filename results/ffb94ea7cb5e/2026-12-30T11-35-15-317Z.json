@@ -1,0 +1,455 @@
+{
+  "url": "https://www.fastly.com/",
+  "name": "Fastly",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798630515317,
+  "date": "2026-12-30T11:35:15.317Z",
+  "runId": "2026-12-30T11-23-12-057Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 70613,
+  "error": null,
+  "variance": {
+    "min": 75,
+    "max": 79,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.fastly.com/",
+    "finalUrl": "https://www.fastly.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 77,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1214,
+      "lcp": 2340,
+      "si": 3904,
+      "tbt": 794,
+      "tti": 16815,
+      "cls": 0,
+      "ttfb": 614,
+      "maxPotentialFid": 230,
+      "serverResponseTime": 9,
+      "networkRtt": 50.8,
+      "networkServerLatency": 86.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 10.6,
+      "resourceLoadDelay": 108.8,
+      "resourceLoadDuration": 10.1,
+      "elementRenderDelay": 376
+    },
+    "weight": {
+      "total": 2376148,
+      "requests": 213,
+      "mainDocument": 43892,
+      "byType": {
+        "total": {
+          "bytes": 2369289,
+          "requests": 207
+        },
+        "script": {
+          "bytes": 1601564,
+          "requests": 51
+        },
+        "image": {
+          "bytes": 591492,
+          "requests": 71
+        },
+        "other": {
+          "bytes": 74672,
+          "requests": 71
+        },
+        "document": {
+          "bytes": 44654,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 29810,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 27097,
+          "requests": 11
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1027986,
+          "requests": 130
+        }
+      },
+      "scripts": 52,
+      "stylesheets": 11,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 28,
+      "bytes": 1025048,
+      "mainThreadMs": 159,
+      "top": [
+        {
+          "entity": "Optanon",
+          "bytes": 229214,
+          "mainThreadMs": 14.9,
+          "byType": {
+            "script": 157264,
+            "image": 19024,
+            "other": 52926
+          },
+          "typedBytes": 229214
+        },
+        {
+          "entity": "Pendo",
+          "bytes": 208640,
+          "mainThreadMs": 15,
+          "byType": {
+            "script": 208178,
+            "other": 364,
+            "image": 98
+          },
+          "typedBytes": 208640
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 189944,
+          "mainThreadMs": 41.1,
+          "byType": {
+            "script": 189927,
+            "image": 17
+          },
+          "typedBytes": 189944
+        },
+        {
+          "entity": "intellimize.co",
+          "bytes": 151016,
+          "mainThreadMs": 16.1,
+          "byType": {
+            "script": 147999,
+            "other": 3017
+          },
+          "typedBytes": 151016
+        },
+        {
+          "entity": "zoominfo.com",
+          "bytes": 35440,
+          "mainThreadMs": 5.3,
+          "byType": {
+            "script": 31903,
+            "other": 3537
+          },
+          "typedBytes": 35440
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4309.6,
+      "byGroup": {
+        "scriptEvaluation": 2509.3,
+        "other": 940.9,
+        "styleLayout": 352,
+        "scriptParseCompile": 272.8,
+        "paintCompositeRender": 117.6,
+        "parseHTML": 63.1,
+        "garbageCollection": 54
+      },
+      "bootupMs": 2407.6,
+      "longTasks": 14,
+      "longestTaskMs": 230
+    },
+    "dom": {
+      "elements": 1722,
+      "depth": 16,
+      "maxChildren": 44
+    },
+    "waste": {
+      "unusedJsBytes": 642500,
+      "unusedCssBytes": 22133,
+      "legacyJsBytes": 58305,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 7493,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 537768.7756944444,
+      "poorlyCachedCount": 27
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 35
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 66
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 4309,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T11:35:27.268Z",
+      "runtimeMs": 10502.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127,
+    "resourceLoadDelay": 1022.7,
+    "resourceLoadDuration": 1205.6,
+    "elementRenderDelay": 40.4
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-12-01",
+      "last": "2026-12-28"
+    },
+    "metrics": {
+      "rtt": {
+        "p75": 204,
+        "rating": null,
+        "distribution": {
+          "good": 19.8,
+          "needsImprovement": 65,
+          "poor": 15.2
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 97.3,
+          "needsImprovement": 1.8,
+          "poor": 0.9
+        }
+      },
+      "ttfb": {
+        "p75": 546,
+        "rating": "good",
+        "distribution": {
+          "good": 85.3,
+          "needsImprovement": 10.6,
+          "poor": 4.1
+        }
+      },
+      "fcp": {
+        "p75": 1798,
+        "rating": "good",
+        "distribution": {
+          "good": 75.1,
+          "needsImprovement": 18.4,
+          "poor": 6.5
+        }
+      },
+      "inp": {
+        "p75": 255,
+        "rating": "needs-improvement",
+        "distribution": {
+          "good": 65.1,
+          "needsImprovement": 28.7,
+          "poor": 6.2
+        }
+      },
+      "lcp": {
+        "p75": 1966,
+        "rating": "good",
+        "distribution": {
+          "good": 85.2,
+          "needsImprovement": 10,
+          "poor": 4.8
+        }
+      }
+    },
+    "cwvPass": false,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Artisanal bits",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Artisanal bits",
+      "x-served-by": "cache-bur-kbur8200098-BUR"
+    },
+    "violations": 3,
+    "passes": 1246,
+    "incomplete": 28,
+    "violationRules": 2,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._internal_wrryh_31",
+            "snippet": "<div class=\"_internal_wrryh_31 _dismissible_wrryh_61\">"
+          },
+          {
+            "selector": "#onetrust-banner-sdk",
+            "snippet": "<div id=\"onetrust-banner-sdk\" class=\"otFloatingFlat otRelFont ot-bottom-left\" tabindex=\"0\" aria-label=\"We value your privacy\" aria-describedby=\"onetrust-policy-text\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://www.fastly.com/cookies/\" aria-label=\"More information about your privacy, opens in a new tab\" rel=\"noopener noreferrer\" target=\"_blank\">Cookie Policy</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d3dab25feb12",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 29 Dec 2026 16:15:56 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "d3dab25feb12",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 29 Dec 2026 16:15:56 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "d3dab25feb12",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 29 Dec 2026 16:15:56 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "d3dab25feb12",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 29 Dec 2026 16:15:56 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "d3dab25feb12",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
