@@ -1,0 +1,478 @@
+{
+  "url": "https://www.deepseek.com/",
+  "name": "DeepSeek",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1798591575902,
+  "date": "2026-12-30T00:46:15.902Z",
+  "runId": "2026-12-30T00-39-28-266Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 205071,
+  "error": null,
+  "variance": {
+    "min": 77,
+    "max": 85,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.deepseek.com/",
+    "finalUrl": "https://www.deepseek.com/en/",
+    "redirect": {
+      "from": "https://www.deepseek.com/",
+      "to": "https://www.deepseek.com/en",
+      "chain": [
+        {
+          "url": "https://www.deepseek.com/",
+          "status": 200
+        },
+        {
+          "url": "https://www.deepseek.com/en/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 77,
+      "accessibility": 87,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1217,
+      "lcp": 6814,
+      "si": 2009,
+      "tbt": 0,
+      "tti": 6821,
+      "cls": 0,
+      "ttfb": 617,
+      "maxPotentialFid": 47,
+      "serverResponseTime": 17,
+      "networkRtt": 7.7,
+      "networkServerLatency": 326.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 20.7,
+      "elementRenderDelay": 1194.7
+    },
+    "weight": {
+      "total": 601908,
+      "requests": 70,
+      "mainDocument": 31856,
+      "byType": {
+        "total": {
+          "bytes": 391585,
+          "requests": 69
+        },
+        "script": {
+          "bytes": 165504,
+          "requests": 40
+        },
+        "image": {
+          "bytes": 66049,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 63054,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 62466,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 19020,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 15492,
+          "requests": 10
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 82804,
+          "requests": 10
+        }
+      },
+      "scripts": 40,
+      "stylesheets": 7,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 82804,
+      "mainThreadMs": 23.9,
+      "top": [
+        {
+          "entity": "volccdn.com",
+          "bytes": 78953,
+          "mainThreadMs": 23.6,
+          "byType": {
+            "script": 78953
+          },
+          "typedBytes": 78953
+        },
+        {
+          "entity": "volces.com",
+          "bytes": 3851,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "other": 3851
+          },
+          "typedBytes": 3851
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1764.3,
+      "byGroup": {
+        "other": 787.5,
+        "scriptEvaluation": 592.4,
+        "styleLayout": 144.7,
+        "scriptParseCompile": 91.7,
+        "garbageCollection": 74.3,
+        "paintCompositeRender": 57,
+        "parseHTML": 16.7
+      },
+      "bootupMs": 546.8,
+      "longTasks": 2,
+      "longestTaskMs": 122
+    },
+    "dom": {
+      "elements": 283,
+      "depth": 18,
+      "maxChildren": 23
+    },
+    "waste": {
+      "unusedJsBytes": 80048,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 44028,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 118483.96666666666,
+      "poorlyCachedCount": 37
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 25,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1517.1,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 4494.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T00:47:57.664Z",
+      "runtimeMs": 50286.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1129.6,
+    "elementRenderDelay": 3640.9
+  },
+  "field": {
+    "source": "crux",
+    "scope": "landing",
+    "url": "https://www.deepseek.com/en/",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-30",
+      "last": "2026-12-27"
+    },
+    "metrics": {
+      "fcp": {
+        "p75": 1641,
+        "rating": "good",
+        "distribution": {
+          "good": 79.1,
+          "needsImprovement": 13.7,
+          "poor": 7.2
+        }
+      },
+      "inp": {
+        "p75": 145,
+        "rating": "good",
+        "distribution": {
+          "good": 85.3,
+          "needsImprovement": 12.2,
+          "poor": 2.5
+        }
+      },
+      "lcp": {
+        "p75": 2228,
+        "rating": "good",
+        "distribution": {
+          "good": 81,
+          "needsImprovement": 13.7,
+          "poor": 5.2
+        }
+      },
+      "rtt": {
+        "p75": 226,
+        "rating": null,
+        "distribution": {
+          "good": 22,
+          "needsImprovement": 59.8,
+          "poor": 18.2
+        }
+      },
+      "cls": {
+        "p75": 0,
+        "rating": "good",
+        "distribution": {
+          "good": 99.2,
+          "needsImprovement": 0.6,
+          "poor": 0.2
+        }
+      },
+      "ttfb": {
+        "p75": 267,
+        "rating": "good",
+        "distribution": {
+          "good": 93.4,
+          "needsImprovement": 4.2,
+          "poor": 2.4
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 4e2a220ffb0d8c4d4b4a7579dfc35b4c.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "mxDqTmC86S5M9sVoyacZmZeKz3F-F5rYaOfFa_uv7sChC2XVh3kS8g=="
+    },
+    "violations": 8,
+    "passes": 354,
+    "incomplete": 7,
+    "violationRules": 4,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:hidden.w-10.h-10",
+            "snippet": "<button class=\"md:hidden flex items-center justify-center w-10 h-10 text-ds-primary\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 6h18M3 12h18M3 18h18\" stroke=\"currentColor…"
+          },
+          {
+            "selector": ".ds-mobile-menu-header > .w-10.h-10.text-ds-primary",
+            "snippet": "<button class=\"flex items-center justify-center w-10 h-10 text-ds-primary\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 6l12 12M6 18L18 6\" stroke=\"currentColor\" stroke-widt…"
+          },
+          {
+            "selector": ".ds-hero-send-btn",
+            "snippet": "<button type=\"button\" class=\"ds-hero-send-btn flex-shrink-0 flex items-center justify-center w-9 h-9 rounded-full overflow-hidden border-none bg-[var(--ds-color-brand-medium-reverse)] text-white curs…"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".shrink-0.text-\\[var\\(--ds-color-brand-medium-reverse\\)\\][href$=\"en/\"]",
+            "snippet": "<a class=\"flex items-center shrink-0 text-[var(--ds-color-brand-medium-reverse)]\" href=\"/en/\">"
+          },
+          {
+            "selector": ".ds-mobile-menu-header > .text-\\[var\\(--ds-color-brand-medium-reverse\\)\\].items-center[href$=\"en/\"]",
+            "snippet": "<a class=\"flex items-center text-[var(--ds-color-brand-medium-reverse)]\" href=\"/en/\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cookie_banner-title",
+            "snippet": "<div class=\"cookie_banner-title\">Cookie Settings</div>"
+          },
+          {
+            "selector": ".cookie_banner-description",
+            "snippet": "<div class=\"cookie_banner-description\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cursor-default",
+            "snippet": "<span class=\"w-8 h-8 flex items-center justify-center text-ds-secondary hover:text-ds-primary transition-colors cursor-default\" aria-label=\"WeChat\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "43f6e67887eb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "45680",
+          "etag": "W/\"d1aec54bb151457d398976ca706aa98a\"",
+          "last-modified": "Mon, 28 Dec 2026 11:53:48 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "43f6e67887eb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "45731",
+          "etag": "W/\"d1aec54bb151457d398976ca706aa98a\"",
+          "last-modified": "Mon, 28 Dec 2026 11:53:48 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "43f6e67887eb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "45781",
+          "etag": "W/\"d1aec54bb151457d398976ca706aa98a\"",
+          "last-modified": "Mon, 28 Dec 2026 11:53:48 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "43f6e67887eb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "45833",
+          "etag": "W/\"d1aec54bb151457d398976ca706aa98a\"",
+          "last-modified": "Mon, 28 Dec 2026 11:53:48 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
