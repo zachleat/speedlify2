@@ -1,0 +1,429 @@
+{
+  "url": "https://testautomation.space/",
+  "name": "testautomation.space",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798741517266,
+  "date": "2026-12-31T18:25:17.266Z",
+  "runId": "2026-12-31T18-24-36-026Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 121047,
+  "error": null,
+  "variance": {
+    "min": 88,
+    "max": 100,
+    "spread": 12,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://testautomation.space/",
+    "finalUrl": "https://testautomation.space/cgi-sys/defaultwebpage.cgi",
+    "redirect": {
+      "from": "https://testautomation.space/",
+      "to": "https://testautomation.space/cgi-sys/defaultwebpage.cgi",
+      "chain": [
+        {
+          "url": "https://testautomation.space/",
+          "status": 200
+        },
+        {
+          "url": "https://testautomation.space/cgi-sys/defaultwebpage.cgi",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 58,
+      "best-practices": 92,
+      "seo": 83,
+      "agentic-browsing": 89
+    },
+    "timings": {
+      "fcp": 1563,
+      "lcp": 1563,
+      "si": 1563,
+      "tbt": 36,
+      "tti": 2456,
+      "cls": 0.147,
+      "ttfb": 944,
+      "maxPotentialFid": 170,
+      "serverResponseTime": 203,
+      "networkRtt": 51,
+      "networkServerLatency": 493.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 207,
+      "elementRenderDelay": 78.2
+    },
+    "weight": {
+      "total": 35805,
+      "requests": 13,
+      "mainDocument": 2869,
+      "byType": {
+        "total": {
+          "bytes": 30199,
+          "requests": 11
+        },
+        "image": {
+          "bytes": 13838,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 11527,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 3907,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 927,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10474,
+          "requests": 2
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 42327,
+      "mainThreadMs": 26,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 42327,
+          "mainThreadMs": 26,
+          "byType": {
+            "script": 42327
+          },
+          "typedBytes": 42327
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 766.1,
+      "byGroup": {
+        "other": 497.3,
+        "scriptEvaluation": 140,
+        "styleLayout": 62.5,
+        "garbageCollection": 36.9,
+        "paintCompositeRender": 10.9,
+        "parseHTML": 10.2,
+        "scriptParseCompile": 8.3
+      },
+      "bootupMs": 143.8,
+      "longTasks": 4,
+      "longestTaskMs": 170
+    },
+    "dom": {
+      "elements": 34,
+      "depth": 8,
+      "maxChildren": 4
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 9725.74,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 13,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1370.7,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 11
+    },
+    "environment": {
+      "lighthouseVersion": "13.9.0",
+      "benchmarkIndex": 2494.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T18:25:18.484Z",
+      "runtimeMs": 55186.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a72b565bcaffce98-LAX",
+      "server": "cloudflare"
+    },
+    "violations": 11,
+    "passes": 62,
+    "incomplete": 1,
+    "violationRules": 7,
+    "version": "4.14.1",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[src$=\"IP_changed.png\"]",
+            "snippet": "<img src=\"/img-sys/IP_changed.png\">"
+          },
+          {
+            "selector": "li:nth-child(2) > .info-image > img",
+            "snippet": "<img src=\"/img-sys/server_misconfigured.png\">"
+          },
+          {
+            "selector": "img[src$=\"server_moved.png\"]",
+            "snippet": "<img src=\"/img-sys/server_moved.png\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".sorry-text",
+            "snippet": "<span class=\"sorry-text\">SORRY!</span>"
+          },
+          {
+            "selector": "#dynamicProviderLink",
+            "snippet": "<a href=\"mailto:webmaster@testautomation.space\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Click this link to contact the host\" id=\"dynamicProviderLink\"> webmaster@testautomation.space </a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "body > .container",
+            "snippet": "<div class=\"container\">"
+          },
+          {
+            "selector": ".additional-info",
+            "snippet": "<section class=\"additional-info\">"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=1\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b145cd33f550",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "b145cd33f550",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "b145cd33f550",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
